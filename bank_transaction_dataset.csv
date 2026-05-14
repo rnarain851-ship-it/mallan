@@ -1,0 +1,2201 @@
+transaction_id,amount,transaction_type,location,device,account_age_years,daily_transactions,is_fraud
+1,127921.42,UPI,Kolkata,ATM Machine,4,8,0
+2,27993.63,UPI,Kolkata,Mobile,10,14,0
+3,6453.36,UPI,Mumbai,Laptop,9,20,0
+4,5404.54,ATM,Kolkata,Tablet,4,15,0
+5,117894.21,UPI,Mumbai,Tablet,6,9,0
+6,31180.35,NEFT,Delhi,Mobile,7,4,0
+7,71859.98,NEFT,Chennai,ATM Machine,13,2,0
+8,145973.38,Card,Delhi,Tablet,2,18,1
+9,58706.34,NetBanking,Chennai,ATM Machine,10,7,0
+10,140943.91,UPI,Kolkata,Laptop,13,10,0
+11,197045.78,ATM,Delhi,Tablet,5,15,1
+12,127173.32,NEFT,Mumbai,ATM Machine,6,7,0
+13,134068.02,NetBanking,Kolkata,Mobile,10,21,1
+14,34310.62,NetBanking,Mumbai,Laptop,8,13,0
+15,54062.57,NetBanking,Kolkata,Laptop,11,11,0
+16,168586.1,UPI,Mumbai,Mobile,13,11,0
+17,80292.84,UPI,Mumbai,ATM Machine,4,21,0
+18,99896.33,NetBanking,Bangalore,Laptop,5,5,0
+19,49400.84,Card,Chennai,ATM Machine,12,19,0
+20,85743.92,Card,Bangalore,ATM Machine,4,5,0
+21,101954.31,UPI,Delhi,Mobile,3,21,1
+22,32080.4,NetBanking,Bangalore,Mobile,7,13,0
+23,119218.1,RTGS,Chennai,ATM Machine,9,1,0
+24,136088.65,UPI,Kolkata,ATM Machine,13,21,1
+25,68101.08,NEFT,Bangalore,Laptop,8,1,0
+26,190767.8,NetBanking,Punjab,Laptop,9,4,0
+27,174116.66,NEFT,Kolkata,Laptop,3,12,0
+28,152525.91,Card,Chennai,Mobile,10,11,0
+29,97772.28,UPI,Punjab,ATM Machine,4,2,0
+30,48250.23,,Delhi,,12,16,0
+31,163223.05,Card,Mumbai,Laptop,11,16,1
+32,189375.05,ATM,Punjab,Tablet,4,18,1
+33,151077.51,NetBanking,Mumbai,ATM Machine,7,22,1
+34,130010.62,RTGS,Chennai,Tablet,2,8,1
+35,45017.0,NEFT,Delhi,Laptop,10,8,0
+36,1537.45,NetBanking,Kolkata,Mobile,4,3,0
+37,181093.46,NEFT,Delhi,Laptop,5,22,1
+38,97134.36,Card,Mumbai,Tablet,4,16,0
+39,161518.65,ATM,Delhi,Mobile,11,14,1
+40,70924.08,RTGS,Bangalore,Mobile,11,21,0
+41,196834.63,UPI,Delhi,Tablet,12,11,1
+42,160138.44,UPI,Mumbai,Laptop,4,18,1
+43,89777.85,RTGS,Mumbai,ATM Machine,8,8,0
+44,174909.74,UPI,Bangalore,Mobile,1,21,1
+45,199856.57,UPI,Delhi,Laptop,3,14,0
+46,97179.66,ATM,Bangalore,Mobile,3,13,1
+47,530.86,RTGS,Punjab,Tablet,5,14,0
+48,139348.64,NetBanking,Chennai,Tablet,3,7,1
+49,59411.89,UPI,Chennai,Mobile,12,11,0
+50,11527.34,Card,Bangalore,Laptop,1,17,0
+51,16114.28,ATM,Delhi,Mobile,11,8,0
+52,80814.73,Card,Mumbai,Mobile,10,3,0
+53,83903.06,Card,Chennai,ATM Machine,15,9,0
+54,40931.41,NetBanking,Punjab,Laptop,5,13,0
+55,26262.57,NetBanking,Punjab,Tablet,6,25,0
+56,187153.28,UPI,Bangalore,Mobile,2,18,1
+57,42709.55,NEFT,Mumbai,ATM Machine,15,3,0
+58,175866.12,NEFT,Punjab,Laptop,8,18,1
+59,140737.63,Card,Kolkata,Mobile,11,18,1
+60,59945.81,NetBanking,Delhi,Laptop,5,4,0
+61,177953.57,NetBanking,Chennai,Laptop,5,10,0
+62,121005.48,NetBanking,Punjab,Laptop,11,21,1
+63,170597.27,Card,Bangalore,ATM Machine,15,2,0
+64,18550.46,RTGS,Punjab,Mobile,1,11,0
+65,154246.73,NetBanking,Punjab,Laptop,12,15,0
+66,110380.92,RTGS,Chennai,Mobile,2,3,0
+67,189015.68,NetBanking,Mumbai,Mobile,14,12,0
+68,116543.66,ATM,Bangalore,Laptop,1,10,1
+69,72993.84,UPI,Punjab,Laptop,11,8,0
+70,133419.99,NEFT,Chennai,Tablet,10,24,1
+71,30995.21,ATM,Mumbai,Laptop,15,14,0
+72,5054.79,NetBanking,Punjab,Tablet,13,22,0
+73,172826.4,ATM,Punjab,Laptop,13,23,1
+74,21708.32,UPI,Bangalore,Laptop,4,15,0
+75,69996.72,ATM,Mumbai,Mobile,11,7,0
+76,79753.35,NEFT,Delhi,ATM Machine,6,21,0
+77,101930.19,NetBanking,Chennai,ATM Machine,1,4,0
+78,175419.98,NEFT,Mumbai,ATM Machine,1,4,0
+79,119354.59,NEFT,Kolkata,ATM Machine,7,20,1
+80,196848.75,UPI,Bangalore,Laptop,5,2,0
+81,141786.18,UPI,Chennai,Laptop,6,14,0
+82,14087.76,NetBanking,Punjab,ATM Machine,11,4,0
+83,143978.88,NEFT,Chennai,ATM Machine,11,14,0
+84,65303.96,NetBanking,Punjab,Laptop,4,14,0
+85,133019.39,RTGS,Kolkata,Laptop,10,19,1
+86,60259.88,Card,Delhi,ATM Machine,5,7,0
+87,86034.64,Card,Chennai,ATM Machine,8,15,0
+88,88487.74,ATM,Chennai,Tablet,13,24,1
+89,34021.31,UPI,Punjab,ATM Machine,2,25,0
+90,47050.23,NEFT,Mumbai,Laptop,3,1,0
+91,9338.12,RTGS,Chennai,Mobile,8,14,0
+92,177238.77,Card,Mumbai,Tablet,8,13,1
+93,48872.49,NetBanking,Kolkata,Mobile,15,25,0
+94,172102.07,UPI,Bangalore,Laptop,3,23,1
+95,103639.75,UPI,Chennai,Laptop,15,4,0
+96,91346.72,RTGS,Kolkata,ATM Machine,13,15,0
+97,122569.2,NetBanking,Chennai,Tablet,14,18,1
+98,89238.13,ATM,Kolkata,Tablet,8,9,1
+99,150380.18,NetBanking,Punjab,Tablet,11,8,1
+100,54992.03,UPI,Kolkata,ATM Machine,4,9,0
+101,67235.92,Card,Delhi,Laptop,3,8,0
+102,76668.75,ATM,Kolkata,Laptop,2,14,0
+103,81579.11,Card,Bangalore,Tablet,1,7,0
+104,166594.94,RTGS,Chennai,Mobile,14,25,1
+105,115180.5,RTGS,Delhi,ATM Machine,5,25,1
+106,78058.33,RTGS,Chennai,Laptop,8,8,0
+107,54659.77,RTGS,Delhi,Tablet,6,22,0
+108,135860.46,RTGS,Kolkata,Laptop,14,15,0
+109,183916.37,Card,Chennai,Mobile,15,13,0
+110,118419.37,NetBanking,Delhi,Mobile,11,14,0
+111,27226.33,RTGS,Mumbai,Mobile,5,13,0
+112,65537.8,RTGS,Punjab,ATM Machine,13,13,0
+113,55723.5,RTGS,Punjab,Mobile,8,1,0
+114,149829.95,UPI,Punjab,Laptop,11,3,0
+115,156268.49,NetBanking,Delhi,Mobile,4,7,0
+116,167861.85,Card,Mumbai,Laptop,3,16,1
+117,133924.82,Card,Mumbai,Tablet,12,9,1
+118,153402.93,ATM,Chennai,Mobile,13,6,1
+119,192947.68,UPI,Chennai,Mobile,15,10,0
+120,115201.77,RTGS,Bangalore,Laptop,2,19,1
+121,138153.82,NetBanking,Mumbai,Mobile,12,25,1
+122,60386.38,NetBanking,Chennai,Mobile,13,19,0
+123,156548.81,NEFT,Chennai,Tablet,11,12,1
+124,13884.45,NetBanking,Punjab,Mobile,14,14,0
+125,164483.95,UPI,Bangalore,ATM Machine,11,15,0
+126,141491.0,RTGS,Mumbai,ATM Machine,10,18,1
+127,154950.83,RTGS,Bangalore,ATM Machine,6,8,0
+128,166163.13,UPI,Punjab,Tablet,4,25,1
+129,92995.22,Card,Kolkata,Tablet,6,1,0
+130,98911.87,NEFT,Mumbai,Tablet,4,12,0
+131,159586.69,NEFT,Punjab,ATM Machine,9,1,0
+132,103373.79,ATM,Delhi,Laptop,12,14,1
+133,97766.71,ATM,Kolkata,Tablet,11,23,1
+134,98215.18,UPI,Delhi,ATM Machine,4,13,0
+135,138388.25,NEFT,Kolkata,ATM Machine,8,18,1
+136,106231.29,RTGS,Kolkata,ATM Machine,6,23,1
+137,90803.68,NEFT,Punjab,Laptop,2,24,0
+138,38597.6,UPI,Kolkata,Laptop,4,7,0
+139,147747.07,NEFT,Kolkata,ATM Machine,2,7,0
+140,59319.67,NEFT,Mumbai,ATM Machine,1,23,0
+141,106873.6,NEFT,Delhi,Mobile,9,10,0
+142,139513.74,ATM,Kolkata,Tablet,2,1,1
+143,114855.44,RTGS,Bangalore,Tablet,6,6,0
+144,193102.98,NEFT,Bangalore,Mobile,14,3,0
+145,80201.42,UPI,Chennai,Mobile,3,5,0
+146,162247.3,NEFT,Delhi,Laptop,2,18,1
+147,152912.24,Card,Chennai,Laptop,13,17,1
+148,76137.57,RTGS,Punjab,Tablet,5,19,0
+149,124243.36,Card,Kolkata,Mobile,13,7,0
+150,125140.45,NEFT,Kolkata,Mobile,3,8,0
+151,34845.33,UPI,Mumbai,Mobile,7,15,0
+152,137905.29,RTGS,Punjab,Mobile,4,10,0
+153,141420.47,NetBanking,Bangalore,Mobile,11,8,0
+154,184789.82,NetBanking,Chennai,Laptop,7,4,0
+155,108958.02,NetBanking,Mumbai,ATM Machine,14,5,0
+156,14374.83,ATM,Punjab,ATM Machine,8,4,0
+157,93792.72,NEFT,Kolkata,Tablet,5,17,0
+158,108042.31,RTGS,Delhi,Mobile,15,14,0
+159,146933.33,Card,Punjab,Mobile,2,8,0
+160,192386.03,Card,Chennai,Mobile,13,22,1
+161,164302.11,Card,Delhi,Laptop,8,17,1
+162,130336.75,NEFT,Mumbai,Tablet,11,16,1
+163,193814.14,RTGS,Punjab,Tablet,6,11,1
+164,134059.69,ATM,Punjab,Tablet,12,16,1
+165,57714.74,RTGS,Chennai,Mobile,8,3,0
+166,62971.98,NEFT,Delhi,Tablet,14,17,0
+167,165002.95,UPI,Kolkata,Tablet,7,2,1
+168,37597.75,NEFT,Chennai,Tablet,11,15,0
+169,152022.11,,Punjab,,15,10,1
+170,87679.41,NetBanking,Bangalore,Mobile,1,21,0
+171,121813.45,ATM,Kolkata,Laptop,5,18,1
+172,2833.53,RTGS,Delhi,Laptop,14,4,0
+173,92343.43,UPI,Kolkata,Laptop,8,23,0
+174,58443.13,NetBanking,Punjab,Tablet,14,16,0
+175,196050.9,ATM,Bangalore,Laptop,7,7,1
+176,184381.44,Card,Kolkata,Laptop,14,3,0
+177,55321.86,RTGS,Punjab,ATM Machine,14,1,0
+178,56639.51,NEFT,Chennai,Tablet,14,5,0
+179,89364.82,RTGS,Punjab,ATM Machine,9,25,0
+180,108731.67,,Punjab,,12,8,0
+181,114402.35,ATM,Bangalore,Mobile,6,24,1
+182,94647.95,RTGS,Bangalore,Laptop,8,2,0
+183,25336.63,Card,Punjab,Mobile,14,15,0
+184,20032.37,RTGS,Delhi,Laptop,7,21,0
+185,193994.36,UPI,Bangalore,ATM Machine,6,20,1
+186,138571.65,NetBanking,Delhi,ATM Machine,14,22,1
+187,171882.5,RTGS,Punjab,Tablet,14,18,1
+188,7276.23,UPI,Mumbai,ATM Machine,4,24,0
+189,18166.83,UPI,Kolkata,Mobile,8,6,0
+190,138830.83,UPI,Delhi,ATM Machine,13,2,0
+191,58744.22,NEFT,Bangalore,Laptop,4,17,0
+192,82469.14,NetBanking,Mumbai,Laptop,3,3,0
+193,121937.41,RTGS,Chennai,Laptop,8,19,1
+194,28709.23,RTGS,Kolkata,ATM Machine,8,9,0
+195,133401.46,RTGS,Punjab,Laptop,2,15,0
+196,189052.6,Card,Punjab,Tablet,12,9,1
+197,91421.48,NEFT,Mumbai,Tablet,14,16,0
+198,21419.99,RTGS,Chennai,ATM Machine,10,10,0
+199,198539.14,NEFT,Delhi,Tablet,5,1,1
+200,113229.21,NetBanking,Kolkata,Mobile,15,20,1
+201,149059.91,NEFT,Mumbai,ATM Machine,4,21,1
+202,38107.38,NEFT,Kolkata,Laptop,11,4,0
+203,180690.4,NetBanking,Delhi,ATM Machine,13,15,0
+204,6769.57,NEFT,Kolkata,Laptop,2,10,0
+205,65411.15,RTGS,Mumbai,Laptop,3,18,0
+206,175304.47,NEFT,Chennai,ATM Machine,14,6,0
+207,51468.32,RTGS,Punjab,ATM Machine,13,4,0
+208,93719.44,UPI,Mumbai,Laptop,14,22,0
+209,144870.92,RTGS,Chennai,ATM Machine,2,13,0
+210,2882.34,Card,Delhi,Tablet,6,22,0
+211,149827.42,NEFT,Chennai,Tablet,14,21,1
+212,188064.35,UPI,Kolkata,Laptop,8,1,0
+213,123947.42,Card,Punjab,Laptop,11,3,0
+214,127117.24,RTGS,Kolkata,ATM Machine,11,14,0
+215,23423.52,UPI,Delhi,ATM Machine,8,4,0
+216,19528.68,Card,Mumbai,Tablet,8,12,0
+217,134130.2,NetBanking,Kolkata,Tablet,10,24,1
+218,145347.17,RTGS,Kolkata,Mobile,14,16,1
+219,123168.88,NEFT,Delhi,ATM Machine,4,15,0
+220,88994.7,ATM,Punjab,Mobile,11,12,1
+221,108938.73,NetBanking,Punjab,Mobile,7,9,0
+222,38042.73,UPI,Bangalore,Mobile,11,7,0
+223,128376.72,Card,Delhi,Mobile,13,11,0
+224,48789.42,ATM,Chennai,Laptop,2,25,0
+225,110886.14,Card,Mumbai,Laptop,6,25,1
+226,29596.08,Card,Delhi,ATM Machine,14,5,0
+227,197506.71,Card,Punjab,Laptop,2,22,1
+228,173302.93,ATM,Delhi,ATM Machine,13,8,1
+229,117811.7,UPI,Mumbai,ATM Machine,1,5,0
+230,148369.44,Card,Delhi,Mobile,8,15,0
+231,155625.61,Card,Chennai,Mobile,8,17,1
+232,44387.8,Card,Delhi,ATM Machine,8,21,0
+233,192808.83,UPI,Bangalore,Tablet,7,22,1
+234,21681.57,NetBanking,Bangalore,Mobile,15,3,0
+235,64490.15,ATM,Delhi,Laptop,5,20,0
+236,126652.04,Card,Kolkata,ATM Machine,7,20,1
+237,106158.31,RTGS,Chennai,Tablet,2,23,1
+238,22971.37,NetBanking,Kolkata,Laptop,7,15,0
+239,177629.4,RTGS,Punjab,Tablet,7,14,1
+240,145949.54,NEFT,Bangalore,ATM Machine,11,9,0
+241,74922.77,ATM,Kolkata,Tablet,2,3,0
+242,166371.2,UPI,Bangalore,Mobile,12,24,1
+243,74592.11,ATM,Chennai,Mobile,10,18,0
+244,112380.51,NetBanking,Delhi,Tablet,6,22,1
+245,188231.86,RTGS,Kolkata,Mobile,5,20,1
+246,62558.53,UPI,Chennai,Laptop,3,22,0
+247,96489.66,UPI,Punjab,ATM Machine,2,25,0
+248,55785.79,ATM,Bangalore,Mobile,10,22,0
+249,165909.21,NEFT,Delhi,Laptop,5,23,1
+250,152505.66,NEFT,Punjab,Mobile,3,5,0
+251,113307.59,RTGS,Delhi,Laptop,12,21,1
+252,194364.88,,Kolkata,,7,14,0
+253,90783.79,ATM,Punjab,ATM Machine,12,11,1
+254,155389.44,Card,Chennai,Mobile,15,2,0
+255,31200.42,,Delhi,,5,15,0
+256,132421.54,RTGS,Chennai,Tablet,7,9,1
+257,43192.24,Card,Delhi,ATM Machine,7,4,0
+258,56720.97,NetBanking,Chennai,Tablet,9,22,0
+259,61753.04,ATM,Bangalore,Mobile,1,7,0
+260,60353.73,ATM,Mumbai,ATM Machine,5,11,0
+261,24084.87,RTGS,Kolkata,Tablet,3,5,0
+262,76103.47,NetBanking,Mumbai,ATM Machine,2,13,0
+263,172366.7,UPI,Bangalore,Mobile,8,3,0
+264,172435.79,Card,Bangalore,Tablet,12,21,1
+265,83597.02,UPI,Bangalore,Mobile,6,6,0
+266,160284.3,Card,Bangalore,ATM Machine,2,14,0
+267,168912.42,ATM,Bangalore,Tablet,9,3,1
+268,79213.76,NEFT,Kolkata,ATM Machine,4,11,0
+269,155845.66,UPI,Chennai,Mobile,9,17,1
+270,38861.35,NEFT,Punjab,Laptop,4,4,0
+271,29374.2,ATM,Mumbai,Laptop,13,25,0
+272,131136.25,ATM,Kolkata,Tablet,8,25,1
+273,112790.72,Card,Bangalore,ATM Machine,14,21,1
+274,63296.17,RTGS,Delhi,Tablet,8,21,0
+275,60633.8,NEFT,Chennai,Mobile,6,17,0
+276,14930.71,,Bangalore,,1,12,0
+277,166356.16,UPI,Kolkata,Mobile,10,20,1
+278,101462.86,RTGS,Chennai,Mobile,8,19,1
+279,130402.31,NEFT,Chennai,Tablet,9,5,1
+280,191548.7,RTGS,Delhi,ATM Machine,12,3,0
+281,100959.35,ATM,Delhi,Laptop,12,15,1
+282,198198.11,Card,Chennai,Laptop,6,12,0
+283,183595.56,RTGS,Bangalore,ATM Machine,11,20,1
+284,10567.87,NetBanking,Kolkata,ATM Machine,2,11,0
+285,18991.74,NetBanking,Bangalore,ATM Machine,5,24,0
+286,170328.1,Card,Mumbai,ATM Machine,2,19,1
+287,132756.06,NEFT,Punjab,Tablet,3,20,1
+288,141795.92,UPI,Punjab,Tablet,11,11,1
+289,162655.64,NetBanking,Kolkata,Mobile,11,22,1
+290,84738.93,NEFT,Delhi,ATM Machine,5,6,0
+291,190238.75,NEFT,Bangalore,Laptop,4,5,0
+292,31073.54,NEFT,Delhi,Mobile,11,11,0
+293,175290.92,Card,Mumbai,Tablet,3,6,1
+294,36251.11,NetBanking,Chennai,Laptop,12,15,0
+295,8834.12,NEFT,Kolkata,Laptop,8,20,0
+296,57057.09,NetBanking,Bangalore,Laptop,9,8,0
+297,61962.63,RTGS,Mumbai,ATM Machine,11,19,0
+298,196889.51,RTGS,Punjab,Tablet,9,17,1
+299,83790.3,ATM,Mumbai,Laptop,14,9,1
+300,10530.74,RTGS,Punjab,Mobile,12,17,0
+301,170248.09,NEFT,Delhi,Laptop,5,15,0
+302,181070.71,ATM,Bangalore,Mobile,15,8,1
+303,163358.98,NEFT,Delhi,Tablet,1,13,1
+304,100451.22,ATM,Bangalore,Mobile,6,8,1
+305,5734.69,UPI,Kolkata,ATM Machine,13,5,0
+306,27606.16,NEFT,Bangalore,Laptop,13,23,0
+307,93875.11,,Delhi,,1,9,0
+308,43209.38,ATM,Chennai,Tablet,2,25,0
+309,57691.51,NEFT,Delhi,Mobile,4,14,0
+310,127826.45,Card,Bangalore,Mobile,2,16,1
+311,119388.13,UPI,Kolkata,Laptop,12,5,0
+312,58325.27,UPI,Chennai,ATM Machine,4,19,0
+313,83371.86,NetBanking,Kolkata,Mobile,9,12,0
+314,13629.1,Card,Chennai,Mobile,7,16,0
+315,8802.53,RTGS,Punjab,ATM Machine,12,1,0
+316,71483.07,UPI,Punjab,Laptop,12,22,0
+317,125688.57,Card,Kolkata,ATM Machine,3,2,0
+318,70524.58,NEFT,Kolkata,Laptop,14,25,0
+319,136968.05,NetBanking,Bangalore,Laptop,13,5,0
+320,12713.8,RTGS,Delhi,ATM Machine,4,2,0
+321,158242.73,UPI,Punjab,ATM Machine,9,13,0
+322,197825.63,Card,Bangalore,ATM Machine,1,25,1
+323,129415.41,NEFT,Punjab,Mobile,14,21,1
+324,66451.74,UPI,Punjab,Tablet,15,13,0
+325,148687.21,RTGS,Punjab,Laptop,8,23,1
+326,99554.93,Card,Punjab,Mobile,12,14,0
+327,15877.51,Card,Mumbai,ATM Machine,6,4,0
+328,16105.78,NetBanking,Punjab,ATM Machine,8,20,0
+329,143560.82,ATM,Kolkata,Tablet,6,15,1
+330,8566.8,NEFT,Chennai,Tablet,5,21,0
+331,196007.45,UPI,Delhi,Tablet,6,17,1
+332,160239.09,NetBanking,Mumbai,Mobile,3,20,1
+333,135649.97,RTGS,Delhi,Laptop,2,8,0
+334,155725.22,NEFT,Punjab,Tablet,10,2,1
+335,121058.46,NetBanking,Bangalore,ATM Machine,6,15,0
+336,152640.59,Card,Mumbai,ATM Machine,7,11,0
+337,129947.19,ATM,Delhi,Mobile,12,6,1
+338,99858.89,RTGS,Chennai,Mobile,5,25,0
+339,52131.93,RTGS,Mumbai,ATM Machine,12,16,0
+340,40115.65,ATM,Delhi,Tablet,3,23,0
+341,89077.73,UPI,Kolkata,ATM Machine,11,12,0
+342,141937.14,Card,Chennai,ATM Machine,15,10,0
+343,170287.27,NetBanking,Kolkata,Laptop,13,12,0
+344,101800.27,UPI,Mumbai,Laptop,4,16,1
+345,5354.18,Card,Chennai,ATM Machine,8,18,0
+346,26041.27,UPI,Delhi,ATM Machine,7,23,0
+347,143802.05,Card,Bangalore,Tablet,14,19,1
+348,14842.77,NEFT,Kolkata,Mobile,8,15,0
+349,136053.79,NEFT,Mumbai,Laptop,13,5,0
+350,86580.4,UPI,Delhi,Laptop,5,6,0
+351,32477.2,NetBanking,Mumbai,ATM Machine,9,10,0
+352,169202.15,NEFT,Mumbai,ATM Machine,3,21,1
+353,60634.64,Card,Delhi,Laptop,10,19,0
+354,30923.43,NetBanking,Chennai,ATM Machine,14,19,0
+355,8334.74,UPI,Delhi,Mobile,11,25,0
+356,115396.57,NetBanking,Mumbai,Tablet,10,21,1
+357,6154.15,NetBanking,Chennai,ATM Machine,11,10,0
+358,96640.67,NetBanking,Bangalore,ATM Machine,8,3,0
+359,137753.85,ATM,Bangalore,Tablet,8,15,1
+360,40884.2,Card,Mumbai,ATM Machine,14,23,0
+361,63931.35,NEFT,Bangalore,Laptop,13,12,0
+362,103044.53,UPI,Punjab,Laptop,8,4,0
+363,53567.59,ATM,Mumbai,Mobile,1,10,0
+364,189082.44,Card,Bangalore,Laptop,14,6,0
+365,162714.22,Card,Kolkata,ATM Machine,4,25,1
+366,31952.55,Card,Bangalore,Tablet,15,10,0
+367,99524.32,UPI,Bangalore,Tablet,4,7,0
+368,116710.49,UPI,Delhi,ATM Machine,8,20,1
+369,176479.66,NetBanking,Kolkata,Tablet,5,18,1
+370,1734.66,UPI,Bangalore,Laptop,15,9,0
+371,145528.86,RTGS,Punjab,Mobile,7,2,0
+372,114099.3,ATM,Punjab,ATM Machine,2,13,1
+373,100900.68,Card,Punjab,Mobile,3,4,0
+374,78841.35,NEFT,Chennai,ATM Machine,13,5,0
+375,39891.67,Card,Bangalore,Mobile,1,2,0
+376,27493.57,NEFT,Bangalore,Tablet,3,20,0
+377,178637.03,ATM,Punjab,ATM Machine,3,13,1
+378,198124.09,NetBanking,Punjab,ATM Machine,9,17,1
+379,106514.73,NetBanking,Chennai,ATM Machine,8,1,0
+380,73734.73,NetBanking,Delhi,Tablet,10,10,0
+381,159371.29,NetBanking,Kolkata,Mobile,10,16,1
+382,53179.53,NetBanking,Chennai,Laptop,12,2,0
+383,116746.3,ATM,Chennai,Tablet,3,22,1
+384,48515.09,Card,Kolkata,Mobile,4,1,0
+385,88263.61,RTGS,Mumbai,Tablet,12,7,0
+386,82134.44,Card,Bangalore,Mobile,12,5,0
+387,103784.77,Card,Punjab,Tablet,9,13,0
+388,62819.14,ATM,Bangalore,ATM Machine,9,12,0
+389,135206.13,NetBanking,Kolkata,ATM Machine,10,16,1
+390,38533.61,ATM,Punjab,ATM Machine,4,10,0
+391,154257.74,NetBanking,Mumbai,Tablet,6,16,1
+392,69825.75,NetBanking,Punjab,ATM Machine,2,19,0
+393,135356.79,RTGS,Bangalore,ATM Machine,13,5,0
+394,58161.49,NEFT,Kolkata,Mobile,6,15,0
+395,131228.81,NetBanking,Bangalore,Laptop,4,18,1
+396,54299.43,Card,Kolkata,ATM Machine,3,4,0
+397,123173.84,Card,Mumbai,Laptop,1,22,1
+398,181046.32,ATM,Kolkata,Laptop,1,4,1
+399,82718.94,NetBanking,Bangalore,Mobile,11,25,0
+400,27579.66,Card,Mumbai,Tablet,11,16,0
+401,95541.96,ATM,Punjab,ATM Machine,5,21,1
+402,11926.6,UPI,Kolkata,Laptop,9,24,0
+403,144651.22,UPI,Mumbai,Tablet,15,6,1
+404,186791.13,UPI,Bangalore,Tablet,3,24,1
+405,192430.06,NEFT,Delhi,Mobile,5,19,1
+406,120596.31,NEFT,Punjab,Tablet,11,18,1
+407,104911.28,ATM,Chennai,Tablet,5,7,1
+408,161781.89,NEFT,Mumbai,Tablet,11,9,1
+409,143747.77,UPI,Kolkata,ATM Machine,13,10,0
+410,113599.47,ATM,Mumbai,Tablet,14,14,1
+411,103104.6,UPI,Bangalore,Mobile,3,5,0
+412,95543.07,ATM,Delhi,ATM Machine,7,8,1
+413,89402.43,NEFT,Punjab,ATM Machine,10,24,0
+414,114618.18,NEFT,Kolkata,ATM Machine,12,8,0
+415,12518.65,UPI,Bangalore,ATM Machine,3,13,0
+416,137246.12,NetBanking,Punjab,Mobile,11,10,0
+417,73572.03,ATM,Mumbai,Laptop,8,5,0
+418,91050.24,Card,Punjab,Tablet,12,18,0
+419,182568.1,Card,Kolkata,Laptop,13,8,0
+420,136100.35,Card,Delhi,Tablet,9,23,1
+421,72420.8,Card,Delhi,Mobile,14,18,0
+422,180587.34,ATM,Chennai,Laptop,3,11,1
+423,170911.75,RTGS,Delhi,Laptop,12,19,1
+424,97816.71,Card,Bangalore,Mobile,8,5,0
+425,102698.24,RTGS,Chennai,Mobile,9,15,0
+426,134586.27,NEFT,Kolkata,Mobile,7,9,0
+427,163309.0,NetBanking,Mumbai,Mobile,1,14,0
+428,68971.32,UPI,Chennai,Mobile,15,3,0
+429,197228.84,RTGS,Delhi,ATM Machine,7,6,0
+430,153817.52,NetBanking,Kolkata,Tablet,6,13,1
+431,89762.57,RTGS,Bangalore,Mobile,11,22,0
+432,174923.29,ATM,Kolkata,ATM Machine,2,6,1
+433,198570.07,RTGS,Chennai,Laptop,12,8,0
+434,166980.84,UPI,Punjab,Tablet,11,24,1
+435,108934.62,Card,Bangalore,Laptop,4,15,0
+436,69297.33,NEFT,Mumbai,Mobile,1,22,0
+437,83906.2,UPI,Mumbai,Laptop,2,4,0
+438,118829.44,RTGS,Chennai,Mobile,4,24,1
+439,8942.92,RTGS,Mumbai,Laptop,13,25,0
+440,11383.16,Card,Punjab,Laptop,14,24,0
+441,115264.46,Card,Chennai,ATM Machine,4,10,0
+442,175264.04,NetBanking,Chennai,Laptop,7,10,0
+443,55103.27,Card,Chennai,Laptop,11,22,0
+444,85497.4,RTGS,Delhi,ATM Machine,11,22,0
+445,76292.81,Card,Punjab,Tablet,7,5,0
+446,60047.71,ATM,Chennai,Tablet,4,8,0
+447,60217.21,NetBanking,Mumbai,Tablet,15,2,0
+448,112520.95,RTGS,Chennai,Laptop,7,8,0
+449,51073.63,NEFT,Kolkata,Mobile,15,15,0
+450,169441.96,UPI,Chennai,Laptop,1,9,0
+451,75495.88,Card,Chennai,Mobile,14,3,0
+452,37713.84,Card,Kolkata,Laptop,8,7,0
+453,173907.82,NEFT,Punjab,Mobile,4,7,0
+454,192419.3,UPI,Kolkata,Tablet,15,8,1
+455,139155.69,NetBanking,Mumbai,Tablet,15,8,1
+456,110460.65,NEFT,Bangalore,Tablet,9,21,1
+457,71915.99,NEFT,Punjab,Tablet,8,4,0
+458,160583.04,NetBanking,Bangalore,ATM Machine,15,7,0
+459,74203.91,RTGS,Delhi,Laptop,12,5,0
+460,3342.36,Card,Chennai,Tablet,5,5,0
+461,39318.74,ATM,Bangalore,Laptop,8,18,0
+462,130956.13,NetBanking,Punjab,ATM Machine,13,16,1
+463,193305.0,NetBanking,Kolkata,Tablet,8,6,1
+464,146581.17,NEFT,Mumbai,Laptop,12,18,1
+465,97714.43,Card,Kolkata,Mobile,9,2,0
+466,167829.79,UPI,Kolkata,Mobile,13,1,0
+467,82537.21,NetBanking,Mumbai,Mobile,12,5,0
+468,1927.38,Card,Bangalore,ATM Machine,1,20,0
+469,127581.95,Card,Bangalore,Tablet,1,1,1
+470,106489.28,RTGS,Delhi,Mobile,9,24,1
+471,55020.67,NEFT,Delhi,Tablet,13,6,0
+472,21492.58,UPI,Chennai,Laptop,4,7,0
+473,123994.19,NEFT,Punjab,ATM Machine,13,13,0
+474,15895.95,RTGS,Bangalore,Laptop,12,8,0
+475,60064.93,UPI,Kolkata,Mobile,2,13,0
+476,75914.88,Card,Bangalore,Mobile,11,1,0
+477,140598.75,UPI,Bangalore,Tablet,11,11,1
+478,113214.74,UPI,Chennai,Mobile,4,7,0
+479,180264.46,NetBanking,Chennai,Tablet,5,2,1
+480,184839.44,NetBanking,Punjab,Mobile,3,11,0
+481,3230.05,ATM,Chennai,Laptop,13,23,0
+482,164198.39,UPI,Punjab,Laptop,10,8,0
+483,113382.51,RTGS,Kolkata,ATM Machine,7,25,1
+484,147975.06,NetBanking,Kolkata,Mobile,9,24,1
+485,194867.23,UPI,Delhi,Tablet,4,3,1
+486,68184.49,Card,Chennai,Tablet,13,11,0
+487,6022.17,,Bangalore,,4,12,0
+488,110652.24,RTGS,Bangalore,Laptop,11,19,1
+489,132168.31,UPI,Chennai,ATM Machine,13,8,0
+490,142650.4,UPI,Punjab,Laptop,7,23,1
+491,156799.67,ATM,Kolkata,Tablet,6,12,1
+492,21399.53,UPI,Punjab,Tablet,6,25,0
+493,54026.31,ATM,Delhi,Laptop,7,15,0
+494,111441.31,Card,Bangalore,Mobile,1,3,0
+495,70847.47,UPI,Chennai,ATM Machine,14,13,0
+496,2566.89,RTGS,Bangalore,Mobile,12,18,0
+497,181050.99,ATM,Chennai,Laptop,11,13,1
+498,33983.4,NEFT,Punjab,ATM Machine,8,5,0
+499,12747.1,RTGS,Punjab,Tablet,5,16,0
+500,156555.06,NEFT,Punjab,Laptop,12,21,1
+501,99210.91,Card,Mumbai,Tablet,2,5,0
+502,61001.13,RTGS,Punjab,Tablet,13,11,0
+503,88100.56,RTGS,Kolkata,Laptop,5,11,0
+504,120681.93,NetBanking,Mumbai,Tablet,6,6,1
+505,192918.47,NEFT,Punjab,Tablet,10,8,1
+506,65244.66,NEFT,Bangalore,ATM Machine,2,19,0
+507,40040.03,Card,Mumbai,Mobile,12,15,0
+508,188600.69,ATM,Bangalore,ATM Machine,14,23,1
+509,13924.82,,Kolkata,,3,21,0
+510,60636.25,NEFT,Kolkata,Laptop,12,14,0
+511,157836.44,UPI,Bangalore,Tablet,10,13,1
+512,106920.04,NetBanking,Bangalore,Mobile,13,12,0
+513,140356.69,Card,Chennai,Mobile,2,25,1
+514,49721.37,NetBanking,Punjab,Laptop,11,20,0
+515,8954.91,NetBanking,Kolkata,Tablet,13,11,0
+516,193146.78,RTGS,Delhi,Mobile,2,9,0
+517,44478.02,NetBanking,Chennai,Laptop,8,12,0
+518,78287.72,NetBanking,Chennai,Laptop,6,1,0
+519,96605.94,NEFT,Bangalore,Mobile,2,24,0
+520,28420.87,NEFT,Punjab,Tablet,13,7,0
+521,104270.85,NEFT,Bangalore,Mobile,8,24,1
+522,139382.98,NEFT,Delhi,ATM Machine,1,23,1
+523,23105.54,NEFT,Kolkata,Mobile,11,6,0
+524,185991.5,NetBanking,Mumbai,Laptop,9,6,0
+525,66264.83,RTGS,Bangalore,Laptop,13,13,0
+526,125989.09,ATM,Kolkata,Tablet,7,1,1
+527,147503.94,ATM,Bangalore,Tablet,7,1,1
+528,140976.65,ATM,Punjab,Mobile,10,4,1
+529,159920.52,Card,Mumbai,ATM Machine,6,7,0
+530,91564.33,NEFT,Kolkata,Tablet,9,21,0
+531,62749.48,,Chennai,,10,4,0
+532,69650.14,RTGS,Chennai,Laptop,14,22,0
+533,141227.07,NEFT,Chennai,Mobile,11,5,0
+534,62705.83,ATM,Punjab,Mobile,3,12,0
+535,138717.96,Card,Bangalore,Tablet,10,5,1
+536,115003.73,RTGS,Mumbai,Tablet,11,18,1
+537,138717.24,NetBanking,Mumbai,Laptop,8,10,0
+538,28145.28,NEFT,Bangalore,Mobile,14,12,0
+539,190373.21,RTGS,Mumbai,Laptop,14,13,0
+540,192769.43,Card,Kolkata,Tablet,7,22,1
+541,98396.0,NetBanking,Bangalore,Tablet,3,3,0
+542,113123.02,ATM,Punjab,Mobile,5,8,1
+543,107567.96,ATM,Bangalore,Tablet,9,17,1
+544,22730.88,UPI,Punjab,ATM Machine,9,25,0
+545,8417.94,NetBanking,Bangalore,Laptop,7,4,0
+546,147224.14,NetBanking,Mumbai,ATM Machine,14,2,0
+547,90001.5,NEFT,Delhi,Tablet,14,4,0
+548,155148.77,ATM,Mumbai,ATM Machine,14,23,1
+549,122091.33,RTGS,Mumbai,Laptop,13,7,0
+550,162724.62,UPI,Chennai,ATM Machine,9,9,0
+551,119411.85,ATM,Punjab,ATM Machine,5,19,1
+552,53541.88,Card,Kolkata,Mobile,3,25,0
+553,157159.64,UPI,Punjab,Laptop,12,5,0
+554,50010.48,NetBanking,Punjab,Laptop,13,22,0
+555,78600.88,ATM,Chennai,ATM Machine,11,14,0
+556,75096.95,UPI,Kolkata,Mobile,7,17,0
+557,149985.5,NetBanking,Punjab,Tablet,8,11,1
+558,116432.91,NetBanking,Delhi,Tablet,11,22,1
+559,139488.07,UPI,Chennai,Tablet,4,14,1
+560,164987.04,RTGS,Punjab,ATM Machine,14,10,0
+561,67617.26,Card,Mumbai,Tablet,13,11,0
+562,178841.52,UPI,Delhi,Mobile,11,15,0
+563,3354.64,ATM,Bangalore,Tablet,1,14,0
+564,40543.41,NetBanking,Mumbai,ATM Machine,3,9,0
+565,18758.66,NEFT,Punjab,Mobile,6,22,0
+566,180769.67,ATM,Delhi,Tablet,11,10,1
+567,145225.07,ATM,Bangalore,Mobile,12,4,1
+568,317.15,RTGS,Delhi,Laptop,10,8,0
+569,103936.91,RTGS,Delhi,Mobile,12,11,0
+570,163440.09,RTGS,Kolkata,Laptop,8,3,0
+571,45866.48,UPI,Kolkata,Mobile,2,11,0
+572,73575.58,NEFT,Mumbai,Tablet,13,25,0
+573,174912.01,NetBanking,Kolkata,Laptop,2,17,1
+574,112701.91,Card,Kolkata,Laptop,8,12,0
+575,144514.16,NetBanking,Kolkata,Laptop,15,14,0
+576,123253.59,RTGS,Mumbai,Mobile,15,4,0
+577,28088.63,UPI,Chennai,Tablet,6,14,0
+578,62969.28,ATM,Mumbai,ATM Machine,11,3,0
+579,49708.59,Card,Chennai,ATM Machine,13,23,0
+580,5462.2,NetBanking,Punjab,Laptop,9,20,0
+581,101953.56,NetBanking,Bangalore,ATM Machine,11,2,0
+582,156781.94,ATM,Bangalore,Tablet,2,8,1
+583,99966.55,Card,Delhi,Mobile,6,11,0
+584,26483.38,Card,Bangalore,ATM Machine,9,22,0
+585,34636.79,RTGS,Delhi,Mobile,10,3,0
+586,2857.31,ATM,Delhi,Mobile,13,13,0
+587,101371.46,NetBanking,Kolkata,Tablet,7,23,1
+588,80515.25,NetBanking,Chennai,Laptop,5,3,0
+589,62050.39,Card,Mumbai,Laptop,9,11,0
+590,78207.23,NetBanking,Kolkata,Mobile,5,23,0
+591,87553.46,ATM,Delhi,Laptop,2,14,1
+592,23285.72,Card,Chennai,Mobile,5,22,0
+593,148364.53,NetBanking,Mumbai,Mobile,1,23,1
+594,27528.64,UPI,Mumbai,Tablet,6,17,0
+595,103492.85,NetBanking,Punjab,Laptop,6,5,0
+596,149980.3,NEFT,Kolkata,Mobile,13,1,0
+597,67068.7,RTGS,Punjab,Mobile,5,23,0
+598,195012.61,NetBanking,Delhi,Tablet,8,17,1
+599,72088.77,RTGS,Chennai,Laptop,6,6,0
+600,51097.7,UPI,Chennai,Mobile,4,24,0
+601,101814.09,UPI,Delhi,Laptop,1,16,1
+602,72858.9,ATM,Mumbai,Mobile,9,23,0
+603,148159.1,,Mumbai,,4,14,0
+604,183179.37,NEFT,Punjab,Mobile,10,12,0
+605,23968.25,NetBanking,Delhi,Laptop,4,17,0
+606,196284.63,RTGS,Delhi,Tablet,14,10,1
+607,154728.14,NEFT,Punjab,Mobile,9,15,0
+608,1693.04,ATM,Punjab,ATM Machine,12,20,0
+609,48592.54,NEFT,Chennai,Tablet,13,25,0
+610,39164.94,Card,Mumbai,Laptop,1,14,0
+611,4879.66,Card,Punjab,Mobile,6,1,0
+612,151809.94,RTGS,Kolkata,ATM Machine,2,7,0
+613,106009.92,ATM,Bangalore,Tablet,1,5,1
+614,142359.33,UPI,Delhi,Laptop,15,17,1
+615,82670.06,NEFT,Bangalore,Mobile,10,4,0
+616,101135.01,NetBanking,Bangalore,Mobile,10,19,1
+617,12550.34,NetBanking,Mumbai,Laptop,5,9,0
+618,170197.65,RTGS,Kolkata,ATM Machine,6,15,0
+619,54463.98,UPI,Mumbai,Laptop,13,25,0
+620,116983.14,ATM,Delhi,Laptop,8,15,1
+621,62875.25,UPI,Chennai,ATM Machine,13,7,0
+622,90438.22,RTGS,Punjab,Mobile,2,6,0
+623,161538.62,NEFT,Kolkata,Mobile,4,11,0
+624,29749.93,NetBanking,Mumbai,ATM Machine,7,17,0
+625,9885.23,NEFT,Punjab,Laptop,1,13,0
+626,170934.8,Card,Kolkata,Laptop,2,15,0
+627,20471.28,ATM,Delhi,Mobile,1,25,0
+628,196515.19,ATM,Mumbai,Tablet,6,22,1
+629,126096.48,NetBanking,Delhi,ATM Machine,15,3,0
+630,4457.86,UPI,Mumbai,Tablet,13,5,0
+631,18486.53,NEFT,Delhi,Mobile,8,2,0
+632,33681.04,Card,Bangalore,Tablet,8,1,0
+633,76607.61,RTGS,Mumbai,ATM Machine,4,6,0
+634,55068.86,RTGS,Mumbai,Mobile,10,20,0
+635,123433.74,NetBanking,Punjab,Tablet,7,18,1
+636,95858.28,UPI,Punjab,Tablet,3,14,0
+637,39971.62,Card,Mumbai,Mobile,7,23,0
+638,71886.51,Card,Bangalore,ATM Machine,15,19,0
+639,100528.41,RTGS,Punjab,Laptop,1,11,0
+640,119463.56,UPI,Punjab,Mobile,13,16,1
+641,105933.52,Card,Mumbai,Laptop,2,8,0
+642,131407.2,NEFT,Chennai,Mobile,13,8,0
+643,115180.85,RTGS,Punjab,Laptop,3,8,0
+644,118544.65,NetBanking,Kolkata,ATM Machine,15,19,1
+645,5738.49,NetBanking,Punjab,Laptop,10,7,0
+646,167355.7,RTGS,Chennai,ATM Machine,3,16,1
+647,7688.95,UPI,Mumbai,Laptop,1,17,0
+648,95650.0,NEFT,Chennai,Laptop,13,5,0
+649,68217.73,ATM,Punjab,Mobile,1,5,0
+650,117363.17,ATM,Delhi,ATM Machine,2,12,1
+651,140937.15,NetBanking,Bangalore,Mobile,6,10,0
+652,64588.38,,Kolkata,,13,21,0
+653,192136.35,NetBanking,Punjab,Laptop,12,18,1
+654,138742.72,Card,Punjab,Laptop,11,19,1
+655,162909.4,RTGS,Punjab,ATM Machine,3,6,0
+656,145793.31,NetBanking,Chennai,Tablet,14,25,1
+657,193040.27,UPI,Mumbai,ATM Machine,15,20,1
+658,44256.96,Card,Delhi,Tablet,3,11,0
+659,149094.13,ATM,Punjab,ATM Machine,3,21,1
+660,177075.52,UPI,Kolkata,ATM Machine,8,1,0
+661,53115.97,ATM,Kolkata,Mobile,6,9,0
+662,157425.3,NetBanking,Delhi,Mobile,7,15,0
+663,146543.64,ATM,Bangalore,Tablet,15,13,1
+664,70311.11,RTGS,Delhi,Tablet,13,19,0
+665,130228.82,NetBanking,Mumbai,Laptop,8,3,0
+666,159858.99,UPI,Punjab,Mobile,6,9,0
+667,190337.26,UPI,Punjab,Laptop,15,13,0
+668,32264.81,UPI,Chennai,Mobile,6,20,0
+669,197056.69,RTGS,Kolkata,Mobile,7,21,1
+670,33082.94,RTGS,Mumbai,Mobile,2,11,0
+671,41189.54,ATM,Bangalore,ATM Machine,11,10,0
+672,59550.39,UPI,Delhi,Tablet,10,18,0
+673,167986.92,ATM,Delhi,ATM Machine,1,14,1
+674,17616.91,NetBanking,Kolkata,Tablet,4,4,0
+675,5244.56,ATM,Kolkata,ATM Machine,2,16,0
+676,168769.44,NEFT,Bangalore,Tablet,8,22,1
+677,53074.38,NetBanking,Chennai,Tablet,3,12,0
+678,177109.99,NEFT,Mumbai,Tablet,1,9,1
+679,88004.11,NEFT,Mumbai,ATM Machine,10,2,0
+680,30311.02,NetBanking,Kolkata,Mobile,2,22,0
+681,68823.9,Card,Bangalore,Laptop,9,2,0
+682,168175.35,Card,Bangalore,Tablet,10,8,1
+683,95304.83,UPI,Bangalore,Mobile,9,19,0
+684,180100.97,Card,Kolkata,Laptop,2,25,1
+685,89863.04,ATM,Mumbai,Laptop,3,2,1
+686,84732.64,NetBanking,Bangalore,Laptop,14,21,0
+687,29660.86,Card,Punjab,ATM Machine,15,24,0
+688,182843.37,UPI,Delhi,Tablet,9,13,1
+689,110455.63,NEFT,Chennai,Tablet,15,1,0
+690,157331.47,Card,Chennai,Tablet,2,14,1
+691,30013.5,Card,Chennai,Mobile,15,4,0
+692,112580.48,UPI,Punjab,ATM Machine,15,14,0
+693,52900.91,NetBanking,Bangalore,Tablet,1,6,0
+694,55155.29,ATM,Chennai,Tablet,1,13,0
+695,177925.89,NEFT,Kolkata,Laptop,1,24,1
+696,95096.12,NEFT,Punjab,Mobile,6,10,0
+697,62258.76,RTGS,Kolkata,Mobile,14,8,0
+698,26963.67,NetBanking,Bangalore,ATM Machine,5,24,0
+699,83412.87,NetBanking,Delhi,Laptop,8,7,0
+700,182695.22,RTGS,Kolkata,Tablet,13,17,1
+701,173451.08,UPI,Chennai,Laptop,2,10,0
+702,141942.92,RTGS,Mumbai,Mobile,3,7,0
+703,175048.59,ATM,Delhi,Laptop,1,15,1
+704,10206.8,NEFT,Kolkata,Laptop,5,12,0
+705,164718.91,Card,Bangalore,Mobile,11,1,0
+706,48463.43,RTGS,Chennai,Tablet,3,16,0
+707,117417.36,NEFT,Punjab,Laptop,14,9,0
+708,149817.33,NetBanking,Delhi,ATM Machine,1,13,0
+709,10025.24,Card,Mumbai,Laptop,11,8,0
+710,135571.28,NEFT,Kolkata,Tablet,9,1,1
+711,172939.52,NetBanking,Delhi,Tablet,15,5,1
+712,129509.57,Card,Delhi,Laptop,5,20,1
+713,161036.61,NEFT,Kolkata,ATM Machine,7,13,0
+714,170332.08,RTGS,Punjab,Laptop,8,10,0
+715,135471.51,Card,Bangalore,Mobile,1,17,1
+716,199885.93,NEFT,Chennai,ATM Machine,5,22,1
+717,21710.1,UPI,Punjab,ATM Machine,11,11,0
+718,172312.17,NEFT,Kolkata,ATM Machine,4,5,0
+719,103506.99,ATM,Delhi,Tablet,11,11,1
+720,136183.07,NetBanking,Delhi,Tablet,5,9,1
+721,181391.62,RTGS,Bangalore,Mobile,10,23,1
+722,198951.27,ATM,Punjab,Laptop,11,18,1
+723,127698.89,RTGS,Kolkata,ATM Machine,9,10,0
+724,169099.31,NetBanking,Chennai,Laptop,5,4,0
+725,94209.1,NetBanking,Punjab,Laptop,11,11,0
+726,130921.49,ATM,Punjab,Laptop,12,10,1
+727,84152.47,NEFT,Punjab,ATM Machine,10,10,0
+728,92805.75,UPI,Bangalore,Mobile,14,21,0
+729,116756.57,Card,Delhi,Tablet,15,7,0
+730,100145.43,NetBanking,Bangalore,ATM Machine,7,2,0
+731,174182.74,ATM,Mumbai,Laptop,6,14,1
+732,197439.6,RTGS,Mumbai,ATM Machine,14,23,1
+733,36153.32,UPI,Bangalore,ATM Machine,11,6,0
+734,62751.47,UPI,Delhi,Tablet,5,7,0
+735,152262.54,ATM,Chennai,Laptop,8,25,1
+736,155972.52,ATM,Chennai,Tablet,11,14,1
+737,80738.36,RTGS,Bangalore,Mobile,1,18,0
+738,39962.91,NEFT,Delhi,ATM Machine,13,17,0
+739,38196.28,NetBanking,Delhi,Laptop,4,23,0
+740,175409.33,NEFT,Mumbai,Mobile,7,17,1
+741,117775.27,ATM,Delhi,Mobile,5,10,1
+742,91239.67,Card,Chennai,ATM Machine,7,22,0
+743,199094.93,NEFT,Bangalore,ATM Machine,13,7,0
+744,33060.21,RTGS,Delhi,Laptop,4,24,0
+745,196977.42,ATM,Kolkata,Mobile,10,17,1
+746,33880.05,NEFT,Kolkata,Mobile,7,21,0
+747,51232.26,Card,Chennai,Mobile,10,2,0
+748,132427.79,NetBanking,Delhi,Mobile,12,4,0
+749,83413.44,RTGS,Delhi,ATM Machine,8,23,0
+750,30710.11,NetBanking,Kolkata,Mobile,5,14,0
+751,132366.75,NetBanking,Chennai,ATM Machine,10,20,1
+752,140175.2,RTGS,Delhi,Mobile,5,4,0
+753,156973.54,RTGS,Mumbai,Laptop,13,9,0
+754,166316.61,ATM,Punjab,Tablet,5,6,1
+755,7977.2,RTGS,Mumbai,Tablet,6,8,0
+756,647.33,NetBanking,Delhi,Mobile,14,19,0
+757,133837.48,ATM,Delhi,Mobile,12,24,1
+758,20347.97,NEFT,Kolkata,Laptop,8,10,0
+759,52898.59,UPI,Delhi,Laptop,14,2,0
+760,170464.51,,Kolkata,,7,24,1
+761,23268.62,UPI,Delhi,Laptop,11,21,0
+762,34185.4,NEFT,Bangalore,ATM Machine,15,24,0
+763,18680.97,NEFT,Mumbai,Mobile,7,13,0
+764,192465.76,NEFT,Bangalore,Tablet,13,14,1
+765,129804.41,ATM,Delhi,Laptop,12,24,1
+766,11823.41,ATM,Delhi,Tablet,15,19,0
+767,96586.7,Card,Kolkata,Tablet,3,20,0
+768,76012.18,NEFT,Chennai,Mobile,14,22,0
+769,176002.05,NetBanking,Mumbai,Tablet,15,16,1
+770,22676.2,RTGS,Bangalore,Mobile,2,9,0
+771,131029.22,UPI,Kolkata,Laptop,11,11,0
+772,103868.03,,Kolkata,,7,22,1
+773,145357.73,RTGS,Punjab,Tablet,3,18,1
+774,178423.17,Card,Delhi,Mobile,11,6,0
+775,101162.96,RTGS,Bangalore,Laptop,2,25,1
+776,98380.43,ATM,Punjab,ATM Machine,1,17,1
+777,44619.03,NetBanking,Bangalore,Tablet,14,8,0
+778,15858.24,RTGS,Chennai,Tablet,2,16,0
+779,89468.92,UPI,Bangalore,Mobile,2,13,0
+780,82526.48,Card,Chennai,Mobile,14,3,0
+781,158377.48,Card,Kolkata,ATM Machine,15,17,1
+782,112510.28,NetBanking,Kolkata,Tablet,6,12,0
+783,165079.67,ATM,Bangalore,ATM Machine,9,25,1
+784,123989.62,RTGS,Kolkata,ATM Machine,12,15,0
+785,22893.27,NetBanking,Mumbai,Mobile,6,12,0
+786,165993.79,NEFT,Chennai,ATM Machine,12,4,0
+787,9251.04,ATM,Bangalore,Laptop,14,23,0
+788,148527.93,RTGS,Delhi,ATM Machine,10,7,0
+789,37589.93,RTGS,Mumbai,Tablet,14,7,0
+790,143385.9,UPI,Bangalore,Mobile,15,21,1
+791,167509.5,Card,Delhi,Tablet,8,22,1
+792,117904.3,Card,Mumbai,Tablet,1,17,1
+793,147269.16,,Bangalore,,15,17,1
+794,156238.19,ATM,Kolkata,Laptop,12,5,1
+795,20800.44,NetBanking,Chennai,ATM Machine,9,13,0
+796,83791.08,Card,Kolkata,Laptop,5,13,0
+797,192722.35,NEFT,Bangalore,Laptop,3,14,0
+798,120544.64,NetBanking,Chennai,ATM Machine,14,23,1
+799,109606.41,NEFT,Kolkata,Laptop,4,7,0
+800,124871.1,NEFT,Kolkata,ATM Machine,15,22,1
+801,26621.08,NetBanking,Kolkata,Laptop,9,18,0
+802,138892.96,NEFT,Kolkata,Mobile,13,12,0
+803,112499.81,Card,Chennai,Tablet,11,24,1
+804,178783.81,Card,Punjab,Tablet,13,1,1
+805,104593.72,UPI,Bangalore,Laptop,1,22,1
+806,11415.29,NEFT,Mumbai,ATM Machine,11,9,0
+807,29371.04,UPI,Kolkata,ATM Machine,4,25,0
+808,108280.3,NEFT,Bangalore,Mobile,10,22,1
+809,147924.55,ATM,Kolkata,Tablet,4,17,1
+810,156883.0,NetBanking,Punjab,Mobile,15,13,0
+811,77572.17,NetBanking,Punjab,Mobile,1,24,0
+812,50343.09,Card,Bangalore,Laptop,15,21,0
+813,140955.35,NetBanking,Punjab,Laptop,13,24,1
+814,192861.54,NEFT,Bangalore,Laptop,11,3,0
+815,37476.62,ATM,Kolkata,Mobile,7,2,0
+816,85758.71,Card,Punjab,Laptop,3,19,0
+817,169218.24,UPI,Punjab,Tablet,12,5,1
+818,8084.12,NEFT,Chennai,Mobile,13,21,0
+819,123160.17,NetBanking,Punjab,Tablet,13,19,1
+820,110077.02,,Kolkata,,9,8,0
+821,191401.84,Card,Delhi,Laptop,7,18,1
+822,107453.49,UPI,Punjab,Laptop,15,7,0
+823,132700.56,NEFT,Punjab,ATM Machine,4,25,1
+824,123694.29,RTGS,Chennai,Mobile,2,22,1
+825,69266.86,ATM,Kolkata,Laptop,1,22,0
+826,177143.47,RTGS,Delhi,Tablet,5,18,1
+827,144822.72,UPI,Chennai,ATM Machine,9,17,1
+828,89166.82,UPI,Punjab,Laptop,6,17,0
+829,16560.86,UPI,Mumbai,Mobile,11,3,0
+830,42235.22,NetBanking,Mumbai,Tablet,14,4,0
+831,41195.36,NetBanking,Kolkata,Tablet,11,3,0
+832,149403.48,ATM,Delhi,Tablet,12,11,1
+833,7673.47,UPI,Delhi,Laptop,13,9,0
+834,111661.03,Card,Mumbai,ATM Machine,7,13,0
+835,90280.02,RTGS,Bangalore,ATM Machine,1,13,0
+836,134692.42,Card,Delhi,Mobile,13,24,1
+837,117163.04,NetBanking,Delhi,ATM Machine,15,17,1
+838,21316.49,NetBanking,Punjab,Mobile,5,25,0
+839,185345.51,RTGS,Bangalore,Mobile,8,6,0
+840,106740.21,ATM,Kolkata,Tablet,13,18,1
+841,59066.2,NetBanking,Mumbai,ATM Machine,11,24,0
+842,129623.33,UPI,Chennai,Laptop,2,2,0
+843,1105.46,Card,Bangalore,Mobile,5,7,0
+844,149684.49,NetBanking,Punjab,Laptop,7,21,1
+845,170306.62,ATM,Mumbai,Laptop,4,20,1
+846,166966.2,ATM,Delhi,Laptop,11,19,1
+847,170465.0,Card,Bangalore,Mobile,5,22,1
+848,13565.82,UPI,Mumbai,Tablet,6,12,0
+849,25730.21,NetBanking,Mumbai,Mobile,5,20,0
+850,14054.8,ATM,Punjab,Tablet,8,11,0
+851,123306.85,NEFT,Kolkata,Laptop,10,19,1
+852,72962.24,NEFT,Bangalore,Laptop,1,11,0
+853,49310.41,ATM,Kolkata,Tablet,5,12,0
+854,26947.74,NetBanking,Punjab,Tablet,8,15,0
+855,71812.45,NEFT,Bangalore,Mobile,3,21,0
+856,121364.87,NEFT,Mumbai,Laptop,5,24,1
+857,177278.53,UPI,Kolkata,Mobile,15,1,0
+858,169932.5,NetBanking,Delhi,Tablet,13,19,1
+859,42630.86,UPI,Chennai,ATM Machine,9,18,0
+860,94473.58,ATM,Punjab,Tablet,4,25,1
+861,117961.19,NEFT,Mumbai,Tablet,9,17,1
+862,18201.75,NEFT,Chennai,Mobile,11,8,0
+863,169611.57,Card,Kolkata,Laptop,13,17,1
+864,28160.1,ATM,Mumbai,Laptop,12,24,0
+865,96752.33,NEFT,Delhi,Laptop,13,16,0
+866,46426.81,NEFT,Punjab,Laptop,1,22,0
+867,41434.14,NEFT,Bangalore,Tablet,15,15,0
+868,176322.24,UPI,Kolkata,ATM Machine,2,23,1
+869,193691.44,NetBanking,Punjab,ATM Machine,10,18,1
+870,114075.01,RTGS,Kolkata,Tablet,6,19,1
+871,130701.98,UPI,Chennai,ATM Machine,7,8,0
+872,103322.72,NEFT,Punjab,Tablet,13,16,1
+873,177445.67,UPI,Chennai,Laptop,8,6,0
+874,46075.15,Card,Kolkata,ATM Machine,4,5,0
+875,37462.44,NEFT,Chennai,Mobile,11,8,0
+876,82981.28,NEFT,Kolkata,Mobile,8,22,0
+877,95815.05,ATM,Chennai,Laptop,11,14,1
+878,4586.96,UPI,Mumbai,Laptop,3,21,0
+879,102577.3,Card,Mumbai,Mobile,3,9,0
+880,184497.13,Card,Bangalore,Mobile,15,24,1
+881,145622.07,NEFT,Delhi,Laptop,8,20,1
+882,198555.89,RTGS,Mumbai,Laptop,14,14,0
+883,120207.66,Card,Mumbai,ATM Machine,3,24,1
+884,137149.67,RTGS,Chennai,Mobile,4,13,0
+885,77153.83,UPI,Delhi,Laptop,9,17,0
+886,136905.13,ATM,Chennai,Mobile,3,16,1
+887,180331.48,Card,Delhi,Mobile,2,16,1
+888,131912.58,Card,Chennai,Mobile,15,25,1
+889,135744.02,RTGS,Chennai,Tablet,6,2,1
+890,139558.8,,Mumbai,,13,25,1
+891,76309.18,Card,Kolkata,Mobile,7,5,0
+892,50978.15,ATM,Delhi,ATM Machine,10,18,0
+893,81788.48,ATM,Delhi,Mobile,10,17,1
+894,23653.94,UPI,Bangalore,Laptop,12,11,0
+895,81828.13,UPI,Mumbai,Tablet,11,19,0
+896,50801.18,Card,Bangalore,ATM Machine,10,9,0
+897,198360.55,RTGS,Mumbai,Tablet,9,18,1
+898,96545.3,NEFT,Chennai,Tablet,5,10,0
+899,115572.47,NetBanking,Bangalore,Laptop,14,22,1
+900,23905.24,ATM,Bangalore,Laptop,2,7,0
+901,101717.87,,Chennai,,3,13,0
+902,192917.59,UPI,Delhi,Laptop,8,20,1
+903,87131.95,UPI,Punjab,Laptop,6,3,0
+904,121844.87,NetBanking,Bangalore,Tablet,10,21,1
+905,104249.01,NetBanking,Chennai,Mobile,13,6,0
+906,128094.23,RTGS,Delhi,Laptop,14,22,1
+907,186158.62,Card,Punjab,Laptop,1,20,1
+908,102158.52,NetBanking,Mumbai,Laptop,11,2,0
+909,72012.03,NetBanking,Delhi,Laptop,2,9,0
+910,155956.61,NEFT,Kolkata,Tablet,7,19,1
+911,40142.05,UPI,Kolkata,Mobile,15,3,0
+912,109963.57,NetBanking,Chennai,ATM Machine,6,9,0
+913,45336.47,ATM,Bangalore,Tablet,10,1,0
+914,52295.39,RTGS,Chennai,Mobile,9,3,0
+915,100683.52,NEFT,Delhi,ATM Machine,15,18,1
+916,162648.16,,Punjab,,7,19,1
+917,96777.62,ATM,Punjab,Tablet,11,15,1
+918,179315.11,UPI,Bangalore,Mobile,5,3,0
+919,76596.38,ATM,Kolkata,Laptop,13,11,0
+920,82543.95,NEFT,Chennai,Mobile,12,9,0
+921,49726.7,UPI,Bangalore,ATM Machine,2,18,0
+922,186286.11,RTGS,Punjab,ATM Machine,4,19,1
+923,53888.25,NetBanking,Kolkata,Laptop,8,24,0
+924,40013.34,NetBanking,Mumbai,ATM Machine,4,8,0
+925,40633.04,ATM,Chennai,ATM Machine,3,25,0
+926,21427.19,UPI,Kolkata,Tablet,10,1,0
+927,152872.42,Card,Delhi,Tablet,6,20,1
+928,63151.84,Card,Punjab,Tablet,3,25,0
+929,183209.77,NEFT,Bangalore,Laptop,13,19,1
+930,25736.37,Card,Bangalore,Tablet,9,2,0
+931,100544.79,RTGS,Kolkata,Laptop,8,4,0
+932,139679.09,RTGS,Punjab,Mobile,1,22,1
+933,42229.4,Card,Delhi,ATM Machine,6,20,0
+934,172382.22,ATM,Chennai,ATM Machine,4,9,1
+935,94321.94,Card,Punjab,ATM Machine,3,16,0
+936,84846.18,RTGS,Kolkata,ATM Machine,6,13,0
+937,55997.94,ATM,Chennai,Laptop,10,22,0
+938,45790.49,,Kolkata,,13,8,0
+939,111112.48,RTGS,Mumbai,Laptop,13,24,1
+940,29994.66,UPI,Mumbai,Tablet,8,5,0
+941,199112.8,NetBanking,Chennai,ATM Machine,13,16,1
+942,60076.83,Card,Chennai,Mobile,7,4,0
+943,138139.58,UPI,Mumbai,ATM Machine,8,21,1
+944,19350.75,NetBanking,Punjab,ATM Machine,6,12,0
+945,112113.97,NEFT,Punjab,Mobile,7,4,0
+946,70282.99,NetBanking,Chennai,Laptop,10,19,0
+947,130008.11,Card,Mumbai,ATM Machine,6,11,0
+948,134671.25,RTGS,Kolkata,Tablet,15,3,1
+949,76276.09,NEFT,Bangalore,Laptop,14,6,0
+950,128152.07,NEFT,Bangalore,Tablet,14,3,1
+951,15914.47,NEFT,Mumbai,ATM Machine,6,21,0
+952,58342.13,NEFT,Chennai,Tablet,5,15,0
+953,156216.71,NEFT,Kolkata,Tablet,7,6,1
+954,36858.85,UPI,Mumbai,Laptop,11,9,0
+955,188093.42,NetBanking,Kolkata,Mobile,4,6,0
+956,79469.41,UPI,Delhi,Tablet,9,2,0
+957,5370.35,RTGS,Chennai,Mobile,2,9,0
+958,123658.62,UPI,Kolkata,Tablet,5,8,1
+959,49554.56,NEFT,Bangalore,Laptop,3,17,0
+960,167719.7,UPI,Delhi,ATM Machine,14,11,0
+961,172861.8,RTGS,Chennai,ATM Machine,9,15,0
+962,27109.47,NetBanking,Chennai,Laptop,10,20,0
+963,91363.03,NetBanking,Kolkata,Tablet,9,21,0
+964,127941.7,NEFT,Punjab,Tablet,9,8,1
+965,160961.08,RTGS,Punjab,ATM Machine,7,9,0
+966,31227.94,UPI,Delhi,Laptop,6,10,0
+967,93892.67,UPI,Kolkata,Tablet,13,16,0
+968,59992.14,RTGS,Punjab,Laptop,13,1,0
+969,109687.62,ATM,Bangalore,Tablet,7,8,1
+970,32737.57,NetBanking,Kolkata,Tablet,14,13,0
+971,44196.43,UPI,Bangalore,Laptop,9,25,0
+972,160011.82,Card,Kolkata,ATM Machine,5,21,1
+973,148611.09,NEFT,Bangalore,Laptop,14,3,0
+974,36563.2,NEFT,Delhi,Tablet,10,15,0
+975,54499.61,Card,Bangalore,Laptop,6,1,0
+976,30514.65,Card,Delhi,Laptop,2,10,0
+977,53912.11,NetBanking,Bangalore,Mobile,4,3,0
+978,30221.67,RTGS,Mumbai,ATM Machine,7,10,0
+979,157166.5,RTGS,Punjab,Tablet,12,2,1
+980,66116.7,ATM,Delhi,ATM Machine,13,13,0
+981,14369.8,RTGS,Mumbai,Laptop,15,9,0
+982,163468.42,UPI,Delhi,Laptop,7,25,1
+983,194996.95,ATM,Kolkata,Mobile,4,15,1
+984,147091.02,UPI,Chennai,Laptop,8,13,0
+985,136320.32,NEFT,Punjab,Laptop,11,24,1
+986,8532.96,Card,Chennai,Mobile,5,16,0
+987,127740.15,ATM,Punjab,Mobile,14,22,1
+988,43635.87,UPI,Mumbai,Tablet,6,1,0
+989,33555.34,NEFT,Chennai,Mobile,7,8,0
+990,1885.08,UPI,Chennai,Tablet,12,20,0
+991,31082.89,UPI,Mumbai,Laptop,8,3,0
+992,137220.33,NEFT,Kolkata,Mobile,1,12,0
+993,128950.52,NetBanking,Chennai,Mobile,3,16,1
+994,46611.66,Card,Kolkata,ATM Machine,13,15,0
+995,146664.45,UPI,Kolkata,Tablet,6,24,1
+996,27032.96,UPI,Bangalore,Tablet,9,10,0
+997,108592.54,RTGS,Mumbai,Laptop,9,12,0
+998,64803.81,RTGS,Punjab,Laptop,2,17,0
+999,31089.59,NEFT,Punjab,ATM Machine,8,1,0
+1000,155205.99,Card,Bangalore,Laptop,15,1,0
+1001,123984.95,NEFT,Chennai,Laptop,6,24,1
+1002,12762.02,Card,Bangalore,Laptop,9,22,0
+1003,99560.08,Card,Mumbai,ATM Machine,6,14,0
+1004,128216.7,UPI,Delhi,Mobile,1,5,0
+1005,35809.9,UPI,Mumbai,Mobile,8,7,0
+1006,19840.84,Card,Kolkata,Tablet,11,16,0
+1007,105211.69,NetBanking,Chennai,ATM Machine,1,12,0
+1008,44222.48,NetBanking,Delhi,Mobile,15,7,0
+1009,131184.3,UPI,Bangalore,Mobile,6,18,1
+1010,148721.14,RTGS,Punjab,Mobile,14,20,1
+1011,53236.55,UPI,Kolkata,Mobile,14,10,0
+1012,15679.28,ATM,Chennai,Mobile,2,24,0
+1013,46280.5,RTGS,Mumbai,Laptop,9,22,0
+1014,49827.73,NetBanking,Mumbai,Tablet,12,4,0
+1015,153280.06,Card,Punjab,Tablet,12,22,1
+1016,85472.29,UPI,Mumbai,Laptop,9,13,0
+1017,100988.09,NetBanking,Mumbai,Tablet,15,12,0
+1018,180506.75,Card,Punjab,ATM Machine,7,25,1
+1019,126684.84,NetBanking,Punjab,Laptop,10,18,1
+1020,42864.23,Card,Kolkata,ATM Machine,6,15,0
+1021,89555.21,RTGS,Delhi,Mobile,5,20,0
+1022,3358.86,ATM,Punjab,Mobile,5,8,0
+1023,43043.08,NEFT,Delhi,ATM Machine,15,18,0
+1024,102303.17,Card,Chennai,Laptop,2,2,0
+1025,92127.92,ATM,Mumbai,ATM Machine,6,19,1
+1026,50046.4,NEFT,Punjab,Mobile,10,13,0
+1027,113856.08,ATM,Kolkata,Mobile,12,11,1
+1028,158601.55,ATM,Bangalore,Mobile,10,21,1
+1029,60148.61,NetBanking,Chennai,Tablet,2,25,0
+1030,11278.95,NEFT,Punjab,Tablet,7,4,0
+1031,173970.32,ATM,Kolkata,Mobile,11,25,1
+1032,126475.5,UPI,Punjab,Mobile,6,18,1
+1033,113026.09,NEFT,Chennai,Laptop,3,2,0
+1034,134759.68,RTGS,Bangalore,Mobile,4,14,0
+1035,58027.63,RTGS,Mumbai,Laptop,6,3,0
+1036,95223.35,NetBanking,Delhi,Tablet,5,3,0
+1037,79765.55,RTGS,Kolkata,Laptop,13,5,0
+1038,96236.41,ATM,Bangalore,Tablet,11,19,1
+1039,39300.25,Card,Kolkata,Laptop,4,3,0
+1040,53324.79,RTGS,Punjab,Mobile,2,22,0
+1041,82775.05,NEFT,Punjab,Laptop,6,12,0
+1042,118816.04,UPI,Punjab,Laptop,6,20,1
+1043,164334.65,RTGS,Chennai,Laptop,8,2,0
+1044,184850.22,ATM,Mumbai,ATM Machine,3,25,1
+1045,145724.5,UPI,Delhi,Mobile,4,20,1
+1046,185353.27,NEFT,Delhi,ATM Machine,12,4,0
+1047,61093.1,RTGS,Delhi,ATM Machine,4,24,0
+1048,107647.29,ATM,Chennai,ATM Machine,9,16,1
+1049,124646.09,ATM,Kolkata,Mobile,7,19,1
+1050,181217.45,Card,Delhi,ATM Machine,3,2,0
+1051,56874.31,NetBanking,Chennai,ATM Machine,1,15,0
+1052,130986.1,UPI,Delhi,Tablet,11,9,1
+1053,132630.03,NetBanking,Punjab,Mobile,1,10,0
+1054,173495.35,NetBanking,Bangalore,Laptop,7,17,1
+1055,195324.73,UPI,Punjab,Tablet,14,20,1
+1056,106358.97,ATM,Mumbai,Tablet,9,23,1
+1057,4395.54,ATM,Chennai,ATM Machine,6,16,0
+1058,78740.62,ATM,Delhi,ATM Machine,11,12,0
+1059,71140.09,NEFT,Mumbai,ATM Machine,13,2,0
+1060,125195.89,RTGS,Delhi,ATM Machine,4,5,0
+1061,68423.05,RTGS,Kolkata,Laptop,2,24,0
+1062,76503.2,NetBanking,Chennai,Laptop,7,8,0
+1063,114622.42,RTGS,Punjab,ATM Machine,8,18,1
+1064,26441.25,NetBanking,Mumbai,Laptop,14,5,0
+1065,61868.78,NetBanking,Chennai,Laptop,7,25,0
+1066,29115.96,Card,Mumbai,ATM Machine,2,18,0
+1067,106639.01,NetBanking,Delhi,Laptop,6,5,0
+1068,145443.2,NEFT,Bangalore,Tablet,5,15,1
+1069,149147.39,NetBanking,Kolkata,ATM Machine,3,25,1
+1070,37667.93,ATM,Mumbai,Mobile,13,20,0
+1071,123427.61,Card,Chennai,Laptop,10,8,0
+1072,46259.38,UPI,Punjab,Mobile,12,25,0
+1073,95372.78,Card,Chennai,Tablet,12,21,0
+1074,74854.48,RTGS,Bangalore,Tablet,3,6,0
+1075,38732.64,UPI,Bangalore,Mobile,15,9,0
+1076,190044.59,ATM,Kolkata,Laptop,13,7,1
+1077,13320.65,RTGS,Chennai,Tablet,12,11,0
+1078,173368.3,ATM,Bangalore,Tablet,13,2,1
+1079,121625.2,RTGS,Kolkata,ATM Machine,7,20,1
+1080,187833.91,Card,Chennai,Mobile,9,4,0
+1081,90376.76,UPI,Mumbai,Tablet,12,2,0
+1082,111584.42,Card,Kolkata,Mobile,4,10,0
+1083,87966.82,NEFT,Punjab,Tablet,3,14,0
+1084,58954.5,UPI,Kolkata,Laptop,8,21,0
+1085,90394.45,NetBanking,Chennai,Mobile,3,25,0
+1086,117131.0,NetBanking,Chennai,Laptop,7,14,0
+1087,64759.84,UPI,Mumbai,Tablet,10,23,0
+1088,179169.4,RTGS,Delhi,ATM Machine,6,23,1
+1089,129750.43,NetBanking,Mumbai,Mobile,2,4,0
+1090,141274.72,NetBanking,Punjab,Mobile,9,23,1
+1091,76879.07,Card,Chennai,Laptop,7,18,0
+1092,76183.34,ATM,Punjab,Laptop,3,5,0
+1093,35855.47,NetBanking,Delhi,Tablet,5,10,0
+1094,146059.33,RTGS,Punjab,Laptop,2,5,0
+1095,192090.73,UPI,Chennai,ATM Machine,1,15,0
+1096,99575.76,RTGS,Chennai,Mobile,10,16,0
+1097,47651.88,Card,Kolkata,Tablet,8,14,0
+1098,88430.88,Card,Chennai,Mobile,4,18,0
+1099,55694.78,NetBanking,Chennai,Laptop,1,6,0
+1100,29736.41,NetBanking,Punjab,Mobile,3,2,0
+1101,133432.61,Card,Punjab,ATM Machine,15,3,0
+1102,9901.37,RTGS,Mumbai,Laptop,11,10,0
+1103,122256.84,NetBanking,Kolkata,Laptop,8,24,1
+1104,115835.36,UPI,Delhi,ATM Machine,6,12,0
+1105,179516.2,UPI,Bangalore,Mobile,5,16,1
+1106,26995.7,NetBanking,Punjab,ATM Machine,9,14,0
+1107,104976.78,NetBanking,Mumbai,Mobile,2,19,1
+1108,145972.73,NetBanking,Chennai,Mobile,8,24,1
+1109,137761.99,NetBanking,Punjab,Tablet,10,11,1
+1110,52006.04,Card,Chennai,ATM Machine,15,5,0
+1111,122896.57,,Chennai,,8,6,1
+1112,176744.37,ATM,Kolkata,ATM Machine,4,1,1
+1113,23729.61,RTGS,Kolkata,Mobile,12,7,0
+1114,159932.91,RTGS,Bangalore,Mobile,6,12,0
+1115,112127.06,NetBanking,Mumbai,Mobile,11,7,0
+1116,138034.41,NEFT,Delhi,ATM Machine,5,17,1
+1117,110043.72,UPI,Delhi,ATM Machine,6,13,0
+1118,144906.89,Card,Delhi,Laptop,4,11,0
+1119,166781.68,NetBanking,Bangalore,Tablet,13,2,1
+1120,129165.88,RTGS,Mumbai,Tablet,15,18,1
+1121,179196.13,RTGS,Bangalore,Mobile,14,17,1
+1122,59938.81,NetBanking,Kolkata,ATM Machine,9,18,0
+1123,3841.81,Card,Kolkata,ATM Machine,13,12,0
+1124,13335.99,ATM,Punjab,Mobile,6,13,0
+1125,125339.52,ATM,Chennai,Tablet,3,20,1
+1126,23457.24,NEFT,Kolkata,ATM Machine,12,2,0
+1127,54372.33,UPI,Bangalore,Laptop,6,15,0
+1128,165908.55,NEFT,Mumbai,ATM Machine,3,4,0
+1129,74905.72,UPI,Mumbai,Mobile,8,17,0
+1130,5084.46,RTGS,Chennai,Laptop,4,11,0
+1131,184734.99,NetBanking,Chennai,ATM Machine,13,11,0
+1132,28744.68,UPI,Chennai,Laptop,4,24,0
+1133,7406.85,RTGS,Kolkata,Mobile,1,10,0
+1134,186474.24,NetBanking,Chennai,Mobile,6,15,0
+1135,177848.26,UPI,Chennai,ATM Machine,1,19,1
+1136,151722.91,NetBanking,Mumbai,ATM Machine,4,7,0
+1137,57384.82,Card,Punjab,Tablet,11,4,0
+1138,54603.58,ATM,Punjab,Mobile,1,20,0
+1139,111969.19,UPI,Mumbai,ATM Machine,9,11,0
+1140,54283.31,NetBanking,Punjab,Laptop,3,3,0
+1141,62344.37,NEFT,Chennai,Tablet,1,5,0
+1142,5895.64,NetBanking,Delhi,Mobile,7,2,0
+1143,17315.3,RTGS,Mumbai,Tablet,10,12,0
+1144,62556.89,ATM,Kolkata,Mobile,15,25,0
+1145,152909.21,Card,Mumbai,Mobile,14,23,1
+1146,93708.35,RTGS,Punjab,Tablet,8,8,0
+1147,189494.91,ATM,Chennai,ATM Machine,15,12,1
+1148,78476.18,NetBanking,Kolkata,ATM Machine,13,11,0
+1149,90711.29,UPI,Delhi,Tablet,2,12,0
+1150,95782.55,ATM,Punjab,ATM Machine,10,19,1
+1151,25566.06,UPI,Bangalore,Mobile,6,18,0
+1152,129925.34,NEFT,Chennai,Tablet,7,19,1
+1153,82747.04,Card,Mumbai,Laptop,8,13,0
+1154,13305.38,ATM,Kolkata,Tablet,13,14,0
+1155,113485.52,NEFT,Chennai,Laptop,3,22,1
+1156,133954.08,NetBanking,Kolkata,Tablet,2,19,1
+1157,119255.49,NEFT,Chennai,Mobile,14,15,0
+1158,35317.18,RTGS,Delhi,Mobile,11,20,0
+1159,154291.54,RTGS,Punjab,Tablet,11,22,1
+1160,12390.3,ATM,Mumbai,Mobile,13,5,0
+1161,132210.19,RTGS,Chennai,ATM Machine,7,20,1
+1162,115628.49,ATM,Mumbai,ATM Machine,5,19,1
+1163,158889.9,NetBanking,Punjab,Tablet,12,12,1
+1164,198058.82,Card,Delhi,Tablet,14,5,1
+1165,170515.79,UPI,Punjab,Mobile,1,23,1
+1166,112050.05,NEFT,Delhi,ATM Machine,14,1,0
+1167,47124.71,NetBanking,Chennai,Tablet,11,11,0
+1168,142383.55,RTGS,Bangalore,Tablet,9,7,1
+1169,132531.26,RTGS,Mumbai,Laptop,9,13,0
+1170,168681.2,NEFT,Bangalore,Laptop,5,22,1
+1171,25197.28,UPI,Delhi,Mobile,3,24,0
+1172,176989.25,NetBanking,Bangalore,Laptop,2,5,0
+1173,128484.36,RTGS,Bangalore,Tablet,10,6,1
+1174,90933.43,RTGS,Chennai,Tablet,7,12,0
+1175,45225.61,RTGS,Chennai,Mobile,10,16,0
+1176,169376.1,ATM,Kolkata,ATM Machine,7,18,1
+1177,115312.84,UPI,Delhi,Tablet,12,12,0
+1178,22721.56,RTGS,Kolkata,Mobile,3,24,0
+1179,146285.51,NEFT,Bangalore,Mobile,9,20,1
+1180,17780.43,RTGS,Kolkata,Mobile,11,21,0
+1181,107885.52,Card,Punjab,Mobile,15,11,0
+1182,107053.15,UPI,Bangalore,Tablet,9,16,1
+1183,114835.66,NEFT,Bangalore,ATM Machine,13,10,0
+1184,57912.77,UPI,Kolkata,ATM Machine,12,19,0
+1185,52162.58,NetBanking,Bangalore,Laptop,10,2,0
+1186,131298.35,NEFT,Kolkata,Mobile,5,16,1
+1187,16593.78,Card,Delhi,ATM Machine,5,5,0
+1188,123197.97,NEFT,Punjab,Mobile,12,4,0
+1189,120803.93,Card,Kolkata,Laptop,11,15,0
+1190,74016.39,,Punjab,,8,6,0
+1191,159894.46,UPI,Punjab,Mobile,3,20,1
+1192,186794.98,ATM,Bangalore,Tablet,13,13,1
+1193,47665.69,RTGS,Kolkata,Laptop,4,19,0
+1194,146898.79,NEFT,Delhi,ATM Machine,13,4,0
+1195,10599.39,RTGS,Bangalore,Tablet,5,16,0
+1196,149255.49,Card,Mumbai,Tablet,11,23,1
+1197,78075.09,NEFT,Mumbai,Tablet,1,10,0
+1198,185451.78,RTGS,Bangalore,ATM Machine,9,22,1
+1199,191178.56,UPI,Chennai,ATM Machine,14,14,0
+1200,122136.07,NetBanking,Punjab,ATM Machine,5,9,0
+1201,160483.04,NEFT,Kolkata,Tablet,8,25,1
+1202,135090.69,ATM,Kolkata,Laptop,9,11,1
+1203,135575.86,ATM,Punjab,Mobile,11,1,1
+1204,166354.73,UPI,Bangalore,Mobile,9,4,0
+1205,137131.36,NEFT,Mumbai,ATM Machine,5,7,0
+1206,6904.95,Card,Delhi,Mobile,10,22,0
+1207,178804.0,ATM,Chennai,Mobile,12,4,1
+1208,17368.64,Card,Mumbai,Tablet,11,25,0
+1209,179989.45,Card,Mumbai,Mobile,12,6,0
+1210,50741.81,RTGS,Kolkata,Mobile,11,15,0
+1211,184546.81,NEFT,Bangalore,ATM Machine,5,6,0
+1212,156168.19,NEFT,Delhi,Tablet,7,11,1
+1213,199192.12,NEFT,Punjab,Laptop,8,3,0
+1214,98395.19,ATM,Chennai,Tablet,3,21,1
+1215,98462.25,ATM,Chennai,Tablet,4,20,1
+1216,128703.3,RTGS,Kolkata,ATM Machine,2,2,0
+1217,14676.61,Card,Kolkata,ATM Machine,13,15,0
+1218,3851.08,RTGS,Mumbai,Mobile,15,2,0
+1219,132954.71,NEFT,Mumbai,ATM Machine,15,13,0
+1220,114970.59,Card,Kolkata,Tablet,8,14,0
+1221,80842.16,NetBanking,Delhi,Laptop,1,13,0
+1222,190835.65,RTGS,Delhi,ATM Machine,6,22,1
+1223,60635.33,UPI,Kolkata,Mobile,6,18,0
+1224,170683.08,NEFT,Delhi,Tablet,13,25,1
+1225,58062.74,ATM,Mumbai,Mobile,7,22,0
+1226,38281.53,NetBanking,Bangalore,Mobile,11,23,0
+1227,71916.3,UPI,Kolkata,Tablet,12,7,0
+1228,28074.6,ATM,Delhi,Laptop,8,13,0
+1229,12692.23,Card,Kolkata,ATM Machine,8,18,0
+1230,192994.27,RTGS,Delhi,Mobile,6,2,0
+1231,67609.95,NetBanking,Delhi,Tablet,2,7,0
+1232,161440.03,NetBanking,Chennai,Tablet,11,18,1
+1233,29875.83,Card,Mumbai,Mobile,1,24,0
+1234,28403.94,NetBanking,Delhi,Tablet,15,20,0
+1235,9255.76,NetBanking,Kolkata,Laptop,1,6,0
+1236,126569.02,NEFT,Delhi,Tablet,10,6,1
+1237,167086.9,UPI,Delhi,Mobile,8,20,1
+1238,159855.13,ATM,Delhi,Laptop,7,11,1
+1239,162323.05,NetBanking,Kolkata,Tablet,6,4,1
+1240,195173.07,Card,Chennai,Laptop,6,7,0
+1241,152869.15,Card,Mumbai,ATM Machine,2,4,0
+1242,54851.28,RTGS,Mumbai,ATM Machine,9,6,0
+1243,87788.38,Card,Delhi,Laptop,2,21,0
+1244,122527.06,ATM,Delhi,Tablet,2,1,1
+1245,1544.08,UPI,Kolkata,ATM Machine,7,23,0
+1246,161501.62,RTGS,Kolkata,Laptop,4,5,0
+1247,128001.16,Card,Bangalore,Tablet,4,6,1
+1248,122146.54,UPI,Chennai,Laptop,12,16,1
+1249,122448.76,UPI,Kolkata,ATM Machine,6,14,0
+1250,1013.55,ATM,Mumbai,Mobile,9,4,0
+1251,123822.3,Card,Chennai,Laptop,8,25,1
+1252,125330.2,ATM,Punjab,Mobile,4,4,1
+1253,159342.93,NetBanking,Bangalore,Tablet,3,6,1
+1254,134061.51,UPI,Delhi,ATM Machine,5,7,0
+1255,86990.86,NEFT,Chennai,Tablet,1,4,0
+1256,148109.34,Card,Mumbai,Laptop,13,1,0
+1257,97063.77,UPI,Delhi,Laptop,12,15,0
+1258,118582.06,NEFT,Bangalore,Laptop,12,22,1
+1259,179684.71,ATM,Delhi,ATM Machine,4,4,1
+1260,47499.96,RTGS,Mumbai,Tablet,15,8,0
+1261,14798.59,Card,Bangalore,Mobile,15,14,0
+1262,29073.76,Card,Bangalore,Laptop,7,12,0
+1263,27367.28,NetBanking,Mumbai,ATM Machine,5,7,0
+1264,67244.68,UPI,Kolkata,Mobile,5,5,0
+1265,22310.74,RTGS,Bangalore,Tablet,3,25,0
+1266,68780.84,NEFT,Chennai,Laptop,13,21,0
+1267,190556.75,ATM,Chennai,Laptop,2,14,1
+1268,171409.06,RTGS,Mumbai,Tablet,14,15,1
+1269,55906.26,NetBanking,Bangalore,Laptop,4,11,0
+1270,86906.32,ATM,Chennai,Laptop,15,19,1
+1271,179660.53,RTGS,Delhi,Mobile,8,24,1
+1272,153744.42,UPI,Bangalore,Tablet,8,23,1
+1273,164276.14,RTGS,Bangalore,Laptop,2,18,1
+1274,150640.43,NetBanking,Kolkata,Tablet,4,5,1
+1275,71745.3,ATM,Kolkata,Mobile,1,16,0
+1276,133840.22,ATM,Kolkata,Tablet,14,19,1
+1277,149482.61,UPI,Bangalore,Tablet,13,5,1
+1278,174852.39,RTGS,Mumbai,ATM Machine,11,15,0
+1279,140810.02,UPI,Kolkata,Mobile,7,23,1
+1280,66647.94,UPI,Punjab,Tablet,13,9,0
+1281,139641.19,Card,Chennai,Laptop,13,22,1
+1282,16283.71,NEFT,Kolkata,Mobile,9,22,0
+1283,72861.71,UPI,Delhi,Tablet,6,15,0
+1284,123864.78,NEFT,Punjab,Laptop,11,18,1
+1285,141004.24,Card,Kolkata,Laptop,3,11,0
+1286,47802.68,UPI,Kolkata,Tablet,12,25,0
+1287,116065.87,NetBanking,Mumbai,Laptop,6,12,0
+1288,179596.81,Card,Kolkata,Tablet,5,2,1
+1289,12767.5,NEFT,Bangalore,Tablet,9,17,0
+1290,165929.01,RTGS,Kolkata,ATM Machine,8,20,1
+1291,73692.36,NetBanking,Kolkata,Mobile,4,15,0
+1292,17553.02,RTGS,Mumbai,ATM Machine,2,4,0
+1293,33036.77,UPI,Kolkata,Laptop,8,5,0
+1294,175011.13,Card,Kolkata,Mobile,5,14,0
+1295,193917.96,Card,Mumbai,Tablet,6,14,1
+1296,88827.62,NetBanking,Delhi,ATM Machine,4,3,0
+1297,4505.12,ATM,Chennai,ATM Machine,7,19,0
+1298,68624.22,NetBanking,Punjab,Tablet,10,22,0
+1299,139403.03,Card,Bangalore,Tablet,5,19,1
+1300,26477.65,NEFT,Mumbai,ATM Machine,4,16,0
+1301,74443.27,NEFT,Delhi,Laptop,6,10,0
+1302,91239.71,ATM,Chennai,Laptop,12,18,1
+1303,57120.79,ATM,Kolkata,Laptop,3,8,0
+1304,23471.78,NEFT,Chennai,Laptop,8,9,0
+1305,73997.46,ATM,Chennai,Mobile,11,11,0
+1306,195606.71,ATM,Punjab,Tablet,9,6,1
+1307,106775.23,UPI,Delhi,Tablet,15,16,1
+1308,153726.78,RTGS,Punjab,Laptop,1,24,1
+1309,109274.5,Card,Punjab,ATM Machine,8,10,0
+1310,193924.15,Card,Kolkata,Laptop,13,19,1
+1311,145735.9,RTGS,Punjab,Mobile,12,16,1
+1312,180044.88,ATM,Kolkata,Mobile,5,1,1
+1313,80385.82,ATM,Bangalore,ATM Machine,2,11,1
+1314,11101.22,NetBanking,Mumbai,Laptop,13,25,0
+1315,55657.64,UPI,Delhi,Tablet,11,22,0
+1316,191528.98,Card,Bangalore,Laptop,8,11,0
+1317,120674.06,Card,Delhi,ATM Machine,7,5,0
+1318,143221.16,RTGS,Punjab,Tablet,6,1,1
+1319,57001.61,NEFT,Punjab,Tablet,14,18,0
+1320,17610.97,NetBanking,Bangalore,Tablet,13,15,0
+1321,57797.94,NetBanking,Bangalore,Tablet,3,19,0
+1322,119627.35,ATM,Mumbai,ATM Machine,8,17,1
+1323,197329.01,UPI,Chennai,Tablet,2,1,1
+1324,81951.18,NEFT,Bangalore,Laptop,9,15,0
+1325,142078.38,ATM,Mumbai,Laptop,14,13,1
+1326,57963.69,RTGS,Delhi,ATM Machine,14,19,0
+1327,60852.48,Card,Kolkata,Tablet,4,1,0
+1328,158264.79,ATM,Punjab,ATM Machine,11,21,1
+1329,94560.98,NetBanking,Kolkata,ATM Machine,7,6,0
+1330,98428.11,NetBanking,Kolkata,Laptop,1,4,0
+1331,152967.2,RTGS,Delhi,ATM Machine,10,16,1
+1332,113158.36,NEFT,Kolkata,Tablet,12,4,0
+1333,74703.12,NetBanking,Chennai,Mobile,14,9,0
+1334,32653.16,UPI,Mumbai,ATM Machine,8,23,0
+1335,27185.93,,Delhi,,6,14,0
+1336,127285.8,NEFT,Delhi,ATM Machine,5,17,1
+1337,127825.41,UPI,Chennai,Laptop,13,21,1
+1338,36731.17,UPI,Chennai,Laptop,9,11,0
+1339,174501.38,NetBanking,Punjab,ATM Machine,11,23,1
+1340,137700.49,UPI,Chennai,ATM Machine,14,5,0
+1341,2678.24,Card,Punjab,ATM Machine,13,16,0
+1342,82457.7,ATM,Delhi,Laptop,3,17,1
+1343,44300.59,ATM,Chennai,Mobile,7,15,0
+1344,183214.63,UPI,Mumbai,Mobile,8,12,0
+1345,62383.54,NEFT,Mumbai,Tablet,15,20,0
+1346,104671.91,NEFT,Mumbai,ATM Machine,1,24,1
+1347,162933.36,ATM,Mumbai,Laptop,12,8,1
+1348,61554.92,ATM,Mumbai,Mobile,7,23,0
+1349,152628.44,UPI,Delhi,Mobile,13,16,1
+1350,151491.07,UPI,Mumbai,Mobile,1,22,1
+1351,102744.49,UPI,Bangalore,Mobile,15,9,0
+1352,8751.97,NEFT,Kolkata,Mobile,13,4,0
+1353,156495.93,Card,Mumbai,Laptop,3,22,1
+1354,70371.58,UPI,Mumbai,ATM Machine,10,12,0
+1355,70505.43,Card,Kolkata,Laptop,9,19,0
+1356,13760.57,Card,Delhi,Laptop,12,7,0
+1357,192856.33,ATM,Chennai,Mobile,12,4,1
+1358,184854.0,Card,Kolkata,Tablet,6,23,1
+1359,117917.18,RTGS,Kolkata,Mobile,3,12,0
+1360,196262.09,RTGS,Mumbai,Laptop,7,4,0
+1361,152305.75,NEFT,Delhi,Tablet,2,17,1
+1362,27268.88,NEFT,Kolkata,ATM Machine,9,24,0
+1363,8217.65,NEFT,Bangalore,Mobile,7,10,0
+1364,91443.46,NetBanking,Punjab,Tablet,4,18,0
+1365,81515.72,RTGS,Mumbai,Mobile,15,16,0
+1366,187822.49,NEFT,Mumbai,Mobile,11,16,1
+1367,134451.89,RTGS,Bangalore,Mobile,2,5,0
+1368,79022.81,NetBanking,Chennai,Mobile,12,6,0
+1369,13035.61,ATM,Punjab,Laptop,10,13,0
+1370,24640.16,RTGS,Kolkata,Tablet,5,25,0
+1371,142727.41,Card,Chennai,ATM Machine,13,21,1
+1372,188650.69,NEFT,Bangalore,Tablet,8,17,1
+1373,55850.24,RTGS,Delhi,Mobile,5,16,0
+1374,99505.03,NetBanking,Mumbai,Mobile,2,24,0
+1375,10665.2,UPI,Bangalore,Mobile,3,13,0
+1376,120956.33,NEFT,Mumbai,ATM Machine,10,20,1
+1377,19357.09,UPI,Kolkata,Tablet,13,15,0
+1378,40466.16,NetBanking,Bangalore,Tablet,9,9,0
+1379,108533.38,Card,Chennai,Mobile,13,2,0
+1380,198143.24,UPI,Bangalore,Tablet,6,13,1
+1381,88566.97,UPI,Delhi,Laptop,9,22,0
+1382,172086.1,NEFT,Kolkata,Laptop,8,14,0
+1383,26984.2,NetBanking,Bangalore,Tablet,13,4,0
+1384,113814.16,RTGS,Kolkata,Tablet,8,18,1
+1385,170884.86,Card,Delhi,Tablet,5,16,1
+1386,118249.92,RTGS,Chennai,ATM Machine,13,10,0
+1387,64164.51,UPI,Chennai,Mobile,3,12,0
+1388,69840.47,NetBanking,Chennai,Mobile,13,21,0
+1389,68317.18,UPI,Bangalore,ATM Machine,6,14,0
+1390,70318.73,NetBanking,Mumbai,Laptop,4,21,0
+1391,62488.7,UPI,Kolkata,Mobile,14,10,0
+1392,22982.81,ATM,Delhi,ATM Machine,1,15,0
+1393,131587.78,RTGS,Chennai,Tablet,5,1,1
+1394,139222.1,Card,Delhi,ATM Machine,7,19,1
+1395,78121.13,Card,Delhi,Tablet,2,23,0
+1396,135054.75,NEFT,Bangalore,ATM Machine,3,20,1
+1397,59974.23,RTGS,Mumbai,Tablet,11,3,0
+1398,168092.06,Card,Mumbai,ATM Machine,5,2,0
+1399,59534.32,Card,Bangalore,Laptop,10,24,0
+1400,191592.42,NetBanking,Chennai,Mobile,10,11,0
+1401,54745.65,Card,Chennai,Tablet,7,7,0
+1402,69528.57,UPI,Kolkata,ATM Machine,9,10,0
+1403,86638.81,Card,Punjab,Laptop,7,13,0
+1404,50327.83,Card,Bangalore,Laptop,15,1,0
+1405,125606.0,Card,Mumbai,Tablet,4,22,1
+1406,192427.2,NetBanking,Bangalore,ATM Machine,15,21,1
+1407,106590.6,Card,Bangalore,Mobile,9,7,0
+1408,72918.51,ATM,Mumbai,Laptop,12,22,0
+1409,153129.46,RTGS,Bangalore,ATM Machine,14,3,0
+1410,126822.1,RTGS,Punjab,ATM Machine,11,6,0
+1411,51363.68,Card,Mumbai,Tablet,4,4,0
+1412,30077.45,UPI,Mumbai,ATM Machine,8,16,0
+1413,112009.02,RTGS,Bangalore,Mobile,4,6,0
+1414,54615.12,UPI,Punjab,ATM Machine,11,18,0
+1415,35279.45,UPI,Kolkata,Tablet,13,1,0
+1416,11159.92,UPI,Punjab,ATM Machine,14,3,0
+1417,180124.92,RTGS,Punjab,Mobile,7,24,1
+1418,168565.78,ATM,Delhi,Mobile,9,22,1
+1419,165813.42,Card,Punjab,Tablet,15,3,1
+1420,47691.56,UPI,Punjab,ATM Machine,14,19,0
+1421,147473.55,NetBanking,Kolkata,Laptop,15,14,0
+1422,43679.88,UPI,Mumbai,Laptop,5,15,0
+1423,81734.27,Card,Delhi,Tablet,9,12,0
+1424,139953.58,UPI,Punjab,Tablet,8,22,1
+1425,49344.7,NEFT,Mumbai,ATM Machine,8,23,0
+1426,73611.08,NEFT,Delhi,Mobile,14,24,0
+1427,132478.46,UPI,Kolkata,Laptop,5,18,1
+1428,76999.57,NetBanking,Kolkata,ATM Machine,15,22,0
+1429,24498.55,ATM,Bangalore,Tablet,1,13,0
+1430,185508.73,NEFT,Punjab,Mobile,15,25,1
+1431,47168.54,ATM,Mumbai,Tablet,11,11,0
+1432,175905.5,NetBanking,Bangalore,Mobile,5,3,0
+1433,164657.24,RTGS,Bangalore,Tablet,15,11,1
+1434,143505.46,UPI,Mumbai,ATM Machine,9,3,0
+1435,70436.08,Card,Kolkata,ATM Machine,8,23,0
+1436,5567.44,UPI,Kolkata,Laptop,11,15,0
+1437,158224.76,ATM,Delhi,Tablet,4,21,1
+1438,61178.95,Card,Delhi,Mobile,3,8,0
+1439,103321.54,NetBanking,Mumbai,Tablet,13,11,0
+1440,90352.83,NetBanking,Mumbai,ATM Machine,3,22,0
+1441,118644.78,NEFT,Punjab,Laptop,2,14,0
+1442,73583.15,RTGS,Bangalore,Laptop,1,1,0
+1443,184630.16,NetBanking,Chennai,Laptop,15,3,0
+1444,194828.1,ATM,Punjab,Laptop,1,13,1
+1445,123639.01,Card,Punjab,Laptop,2,12,0
+1446,34107.56,Card,Delhi,Mobile,12,17,0
+1447,87088.23,RTGS,Kolkata,Tablet,2,8,0
+1448,142741.39,ATM,Punjab,ATM Machine,12,16,1
+1449,76476.5,RTGS,Mumbai,Laptop,14,10,0
+1450,145368.94,ATM,Bangalore,Laptop,7,5,1
+1451,5851.75,NEFT,Mumbai,Tablet,15,8,0
+1452,73990.58,,Kolkata,,2,1,0
+1453,93829.43,NEFT,Kolkata,Tablet,11,7,0
+1454,142695.86,NetBanking,Bangalore,ATM Machine,2,4,0
+1455,111444.29,UPI,Punjab,Laptop,8,12,0
+1456,199348.21,NetBanking,Chennai,Mobile,1,9,0
+1457,100957.95,RTGS,Punjab,Tablet,11,12,0
+1458,26534.43,Card,Delhi,Laptop,5,6,0
+1459,100798.97,NEFT,Bangalore,Laptop,2,11,0
+1460,142080.09,RTGS,Mumbai,ATM Machine,2,11,0
+1461,8928.02,ATM,Bangalore,ATM Machine,12,12,0
+1462,185254.78,NEFT,Punjab,ATM Machine,9,11,0
+1463,87211.5,ATM,Punjab,Tablet,13,5,1
+1464,111179.37,NetBanking,Kolkata,Tablet,1,7,0
+1465,29809.3,ATM,Mumbai,Mobile,8,9,0
+1466,32794.64,RTGS,Bangalore,Mobile,15,16,0
+1467,8254.26,NEFT,Kolkata,Tablet,8,16,0
+1468,22586.93,NetBanking,Mumbai,Mobile,6,3,0
+1469,40826.37,NEFT,Mumbai,Laptop,12,17,0
+1470,164532.09,Card,Kolkata,Laptop,10,1,0
+1471,105250.48,Card,Mumbai,Tablet,15,3,0
+1472,49306.87,RTGS,Kolkata,Mobile,15,11,0
+1473,5289.84,,Kolkata,,7,12,0
+1474,118108.67,UPI,Punjab,Laptop,1,3,0
+1475,92100.61,NetBanking,Kolkata,Tablet,8,21,0
+1476,191044.79,Card,Kolkata,Mobile,6,2,0
+1477,131268.93,RTGS,Punjab,Laptop,4,2,0
+1478,160331.44,NEFT,Punjab,Mobile,12,3,0
+1479,109476.53,Card,Bangalore,Mobile,7,9,0
+1480,35684.36,RTGS,Delhi,Mobile,14,7,0
+1481,32671.84,RTGS,Punjab,Laptop,2,10,0
+1482,98219.94,RTGS,Kolkata,ATM Machine,15,22,0
+1483,120742.37,NEFT,Kolkata,Mobile,14,12,0
+1484,102579.38,RTGS,Bangalore,Tablet,8,9,0
+1485,112655.11,RTGS,Delhi,Tablet,13,12,0
+1486,122812.17,RTGS,Kolkata,Tablet,2,2,1
+1487,102716.96,RTGS,Kolkata,Laptop,11,22,1
+1488,142755.73,RTGS,Chennai,Mobile,5,15,0
+1489,87527.37,RTGS,Punjab,Laptop,3,22,0
+1490,180590.43,ATM,Chennai,Tablet,5,19,1
+1491,9640.88,UPI,Delhi,Mobile,9,14,0
+1492,82662.58,RTGS,Kolkata,ATM Machine,6,9,0
+1493,117155.02,Card,Delhi,Mobile,12,22,1
+1494,92629.5,ATM,Bangalore,Mobile,2,14,1
+1495,175363.39,NEFT,Punjab,Tablet,13,22,1
+1496,90044.59,NEFT,Punjab,Laptop,4,6,0
+1497,15736.28,Card,Punjab,Mobile,7,18,0
+1498,3681.25,RTGS,Delhi,Mobile,3,21,0
+1499,95476.26,NetBanking,Bangalore,Tablet,5,20,0
+1500,162645.18,Card,Punjab,Tablet,13,10,1
+1501,17618.26,ATM,Delhi,Laptop,2,1,0
+1502,139236.89,ATM,Delhi,Laptop,8,21,1
+1503,29116.32,ATM,Bangalore,Laptop,2,10,0
+1504,153967.26,ATM,Bangalore,Tablet,1,4,1
+1505,33304.49,ATM,Kolkata,Tablet,8,16,0
+1506,4023.59,RTGS,Chennai,Laptop,4,10,0
+1507,113929.15,RTGS,Delhi,ATM Machine,1,4,0
+1508,126118.94,NetBanking,Bangalore,Tablet,14,16,1
+1509,147441.95,Card,Kolkata,ATM Machine,1,16,1
+1510,79996.11,Card,Chennai,Tablet,4,23,0
+1511,12234.87,UPI,Bangalore,ATM Machine,9,3,0
+1512,53642.99,NetBanking,Bangalore,Tablet,2,16,0
+1513,124577.07,NetBanking,Punjab,Tablet,12,14,1
+1514,4259.3,NEFT,Kolkata,Laptop,8,12,0
+1515,87678.33,Card,Mumbai,ATM Machine,15,20,0
+1516,170705.41,NetBanking,Kolkata,Tablet,3,10,1
+1517,144626.7,RTGS,Bangalore,ATM Machine,13,16,1
+1518,159971.04,ATM,Chennai,Laptop,5,23,1
+1519,149875.93,NetBanking,Bangalore,Laptop,3,7,0
+1520,31347.19,RTGS,Delhi,Tablet,8,10,0
+1521,47020.31,Card,Delhi,Mobile,6,9,0
+1522,71473.07,ATM,Mumbai,Mobile,13,3,0
+1523,67613.18,UPI,Chennai,Laptop,2,18,0
+1524,44896.72,NEFT,Punjab,ATM Machine,13,2,0
+1525,154041.97,Card,Punjab,Laptop,14,23,1
+1526,174751.77,Card,Kolkata,Mobile,12,2,0
+1527,185333.76,RTGS,Bangalore,Mobile,2,20,1
+1528,121970.2,UPI,Chennai,Mobile,9,4,0
+1529,33492.56,UPI,Mumbai,ATM Machine,3,24,0
+1530,58495.39,RTGS,Chennai,Tablet,12,4,0
+1531,30943.72,NEFT,Punjab,Laptop,2,7,0
+1532,87877.78,RTGS,Delhi,Laptop,14,16,0
+1533,68329.88,Card,Mumbai,Mobile,5,12,0
+1534,143068.43,RTGS,Punjab,Laptop,3,25,1
+1535,150726.08,RTGS,Mumbai,Laptop,13,14,0
+1536,82740.54,RTGS,Bangalore,ATM Machine,1,15,0
+1537,29202.3,UPI,Kolkata,Mobile,2,11,0
+1538,63029.43,ATM,Bangalore,Mobile,7,25,0
+1539,7515.04,NetBanking,Mumbai,Mobile,11,23,0
+1540,159834.25,Card,Punjab,Tablet,7,22,1
+1541,140188.0,NEFT,Kolkata,ATM Machine,15,12,0
+1542,1679.66,NEFT,Chennai,Laptop,12,13,0
+1543,89293.19,ATM,Chennai,Tablet,12,12,1
+1544,177546.21,NetBanking,Bangalore,Laptop,15,10,0
+1545,16947.76,Card,Punjab,Tablet,12,24,0
+1546,148036.44,ATM,Chennai,ATM Machine,4,3,1
+1547,102383.15,NEFT,Chennai,ATM Machine,13,21,1
+1548,32089.47,UPI,Chennai,ATM Machine,4,25,0
+1549,60858.02,RTGS,Chennai,Mobile,12,2,0
+1550,168332.53,NEFT,Kolkata,ATM Machine,2,2,0
+1551,151336.33,UPI,Bangalore,ATM Machine,10,24,1
+1552,1142.16,NEFT,Mumbai,Laptop,6,10,0
+1553,56978.65,NetBanking,Chennai,Laptop,12,13,0
+1554,103981.36,ATM,Delhi,ATM Machine,9,19,1
+1555,38591.8,NEFT,Bangalore,Mobile,3,23,0
+1556,85195.86,RTGS,Delhi,Mobile,1,14,0
+1557,177713.01,RTGS,Mumbai,Tablet,2,12,1
+1558,135396.81,RTGS,Chennai,Tablet,14,9,1
+1559,116902.33,NetBanking,Bangalore,Tablet,12,16,1
+1560,146370.22,RTGS,Mumbai,Laptop,9,5,0
+1561,97004.4,RTGS,Mumbai,Mobile,12,7,0
+1562,91140.93,UPI,Kolkata,Laptop,9,12,0
+1563,184347.3,,Chennai,,2,4,1
+1564,73980.23,NEFT,Delhi,Laptop,2,12,0
+1565,61054.43,NEFT,Punjab,ATM Machine,8,1,0
+1566,158261.62,ATM,Chennai,Tablet,1,10,1
+1567,177822.54,ATM,Mumbai,Tablet,1,4,1
+1568,109552.71,UPI,Delhi,Tablet,8,19,1
+1569,62009.41,RTGS,Punjab,Tablet,8,24,0
+1570,166753.32,ATM,Mumbai,Tablet,13,15,1
+1571,133477.43,ATM,Kolkata,ATM Machine,2,20,1
+1572,132934.01,RTGS,Bangalore,Laptop,15,13,0
+1573,67865.68,UPI,Kolkata,Tablet,12,9,0
+1574,129218.71,ATM,Kolkata,Mobile,10,21,1
+1575,159252.14,NetBanking,Punjab,Mobile,11,18,1
+1576,17121.89,Card,Chennai,Mobile,10,17,0
+1577,37960.23,,Chennai,,2,22,0
+1578,187242.74,ATM,Delhi,ATM Machine,13,7,1
+1579,49132.81,NetBanking,Chennai,Tablet,2,18,0
+1580,121410.28,RTGS,Chennai,Mobile,8,1,0
+1581,68057.32,ATM,Bangalore,Mobile,14,17,0
+1582,63544.75,NEFT,Delhi,Mobile,2,18,0
+1583,33714.38,ATM,Mumbai,ATM Machine,13,3,0
+1584,30930.05,RTGS,Kolkata,Laptop,1,20,0
+1585,192228.55,ATM,Delhi,Mobile,5,13,1
+1586,19838.97,ATM,Bangalore,ATM Machine,5,13,0
+1587,188321.35,UPI,Delhi,Laptop,4,25,1
+1588,119441.22,ATM,Bangalore,Tablet,2,9,1
+1589,12220.33,RTGS,Chennai,Tablet,2,16,0
+1590,5878.4,NetBanking,Mumbai,Mobile,5,18,0
+1591,192698.59,NetBanking,Delhi,Laptop,13,18,1
+1592,130345.03,ATM,Punjab,Tablet,8,3,1
+1593,169270.94,Card,Mumbai,Laptop,6,18,1
+1594,197063.21,ATM,Chennai,Tablet,15,18,1
+1595,90403.23,,Bangalore,,11,6,0
+1596,208.53,RTGS,Punjab,ATM Machine,14,22,0
+1597,76092.69,NEFT,Kolkata,Laptop,10,17,0
+1598,56334.13,ATM,Kolkata,Mobile,5,3,0
+1599,79121.45,UPI,Mumbai,ATM Machine,15,14,0
+1600,42248.95,Card,Punjab,ATM Machine,11,9,0
+1601,195930.11,NetBanking,Bangalore,ATM Machine,4,22,1
+1602,196606.09,NEFT,Mumbai,Tablet,10,11,1
+1603,3273.34,NetBanking,Mumbai,Mobile,10,16,0
+1604,955.42,UPI,Kolkata,Laptop,7,18,0
+1605,179064.11,NetBanking,Bangalore,Tablet,9,3,1
+1606,157482.32,NetBanking,Kolkata,Mobile,9,1,0
+1607,178525.18,NetBanking,Bangalore,Mobile,6,13,0
+1608,165510.62,NEFT,Bangalore,Laptop,14,25,1
+1609,162392.75,UPI,Delhi,Tablet,6,7,1
+1610,88971.07,ATM,Kolkata,Mobile,13,9,1
+1611,136142.81,NetBanking,Punjab,Laptop,2,20,1
+1612,125084.79,,Mumbai,,8,12,0
+1613,7455.53,RTGS,Kolkata,Laptop,1,7,0
+1614,196854.28,NetBanking,Bangalore,Mobile,14,9,0
+1615,113863.54,RTGS,Mumbai,Laptop,11,24,1
+1616,113184.84,NetBanking,Chennai,Laptop,2,19,1
+1617,25736.45,UPI,Mumbai,ATM Machine,15,19,0
+1618,171110.24,Card,Kolkata,ATM Machine,4,22,1
+1619,4721.19,NetBanking,Kolkata,ATM Machine,11,18,0
+1620,176632.08,UPI,Bangalore,Mobile,14,11,0
+1621,86566.38,RTGS,Punjab,Mobile,11,17,0
+1622,93370.69,NEFT,Chennai,Mobile,15,24,0
+1623,44987.19,NEFT,Bangalore,Tablet,6,1,0
+1624,78432.59,NEFT,Delhi,Mobile,12,8,0
+1625,195621.31,RTGS,Delhi,Laptop,4,6,0
+1626,65912.0,UPI,Kolkata,Mobile,1,16,0
+1627,86446.59,UPI,Chennai,ATM Machine,14,9,0
+1628,49506.0,RTGS,Mumbai,ATM Machine,14,2,0
+1629,164344.6,Card,Mumbai,Mobile,13,20,1
+1630,123951.35,UPI,Kolkata,Tablet,10,4,1
+1631,17198.39,UPI,Delhi,Tablet,6,23,0
+1632,13099.14,ATM,Delhi,Tablet,1,10,0
+1633,122186.65,RTGS,Delhi,Mobile,11,2,0
+1634,111895.68,NEFT,Bangalore,Tablet,2,20,1
+1635,150417.48,ATM,Chennai,Mobile,8,13,1
+1636,92895.4,RTGS,Chennai,Mobile,6,21,0
+1637,187523.21,UPI,Bangalore,ATM Machine,10,7,0
+1638,21690.52,UPI,Chennai,Mobile,10,7,0
+1639,180883.56,ATM,Kolkata,ATM Machine,6,14,1
+1640,96331.72,Card,Bangalore,Laptop,4,5,0
+1641,159425.41,UPI,Mumbai,ATM Machine,10,14,0
+1642,102673.84,NetBanking,Punjab,ATM Machine,10,18,1
+1643,155121.58,ATM,Bangalore,ATM Machine,10,11,1
+1644,58283.68,UPI,Chennai,Laptop,1,8,0
+1645,101470.86,Card,Delhi,Tablet,6,7,0
+1646,195304.5,NetBanking,Mumbai,Mobile,6,7,0
+1647,133605.24,,Kolkata,,10,23,1
+1648,66295.97,Card,Chennai,ATM Machine,10,10,0
+1649,83797.19,ATM,Delhi,Tablet,15,2,1
+1650,99236.54,UPI,Kolkata,Laptop,12,8,0
+1651,93360.7,ATM,Mumbai,Tablet,12,25,1
+1652,190522.39,NEFT,Kolkata,Tablet,4,13,1
+1653,36930.48,UPI,Punjab,Mobile,2,12,0
+1654,6100.52,UPI,Mumbai,ATM Machine,8,7,0
+1655,126303.78,NEFT,Delhi,Mobile,4,7,0
+1656,56891.77,ATM,Punjab,Laptop,6,18,0
+1657,49268.26,ATM,Delhi,Laptop,14,9,0
+1658,182138.73,UPI,Kolkata,Laptop,7,21,1
+1659,157504.07,UPI,Punjab,Laptop,5,15,0
+1660,48105.97,NEFT,Kolkata,Laptop,9,20,0
+1661,176344.59,NetBanking,Delhi,Mobile,3,5,0
+1662,159000.13,ATM,Chennai,Tablet,12,12,1
+1663,63658.53,RTGS,Kolkata,Laptop,15,2,0
+1664,152640.17,Card,Mumbai,ATM Machine,13,5,0
+1665,65603.35,UPI,Kolkata,ATM Machine,14,5,0
+1666,170315.38,Card,Bangalore,Laptop,12,3,0
+1667,156954.58,NetBanking,Chennai,Mobile,3,17,1
+1668,77684.36,NetBanking,Chennai,ATM Machine,8,17,0
+1669,92907.03,NEFT,Kolkata,ATM Machine,9,23,0
+1670,96711.08,RTGS,Bangalore,ATM Machine,10,13,0
+1671,127657.31,Card,Kolkata,Mobile,4,8,0
+1672,178987.44,RTGS,Mumbai,Tablet,4,10,1
+1673,85062.07,RTGS,Chennai,Laptop,15,12,0
+1674,50980.4,UPI,Mumbai,Mobile,5,15,0
+1675,103812.26,ATM,Chennai,Mobile,8,17,1
+1676,124263.05,RTGS,Bangalore,Tablet,7,14,1
+1677,73565.64,RTGS,Punjab,ATM Machine,7,1,0
+1678,35995.19,ATM,Punjab,Mobile,6,3,0
+1679,58974.11,Card,Chennai,Mobile,13,9,0
+1680,185328.52,UPI,Delhi,Mobile,6,2,0
+1681,109250.61,NEFT,Mumbai,ATM Machine,5,10,0
+1682,149067.75,NetBanking,Punjab,Laptop,12,20,1
+1683,199599.34,NetBanking,Kolkata,ATM Machine,1,25,1
+1684,59964.88,NEFT,Bangalore,Tablet,14,19,0
+1685,151585.43,UPI,Bangalore,Laptop,14,13,0
+1686,45592.94,NetBanking,Kolkata,Laptop,8,8,0
+1687,103213.49,Card,Bangalore,Tablet,6,3,0
+1688,62683.66,ATM,Bangalore,Tablet,4,15,0
+1689,90049.39,Card,Delhi,ATM Machine,3,19,0
+1690,174762.67,NEFT,Kolkata,Mobile,8,22,1
+1691,166876.35,NEFT,Mumbai,Tablet,7,22,1
+1692,150549.97,NetBanking,Chennai,ATM Machine,6,19,1
+1693,4745.64,UPI,Mumbai,Laptop,6,19,0
+1694,126004.88,Card,Chennai,Tablet,7,7,1
+1695,189743.67,UPI,Chennai,Tablet,4,16,1
+1696,21816.81,Card,Bangalore,ATM Machine,2,6,0
+1697,20952.2,Card,Mumbai,Mobile,14,23,0
+1698,120712.45,UPI,Mumbai,Laptop,2,13,0
+1699,56835.14,ATM,Punjab,Mobile,8,2,0
+1700,73793.59,UPI,Mumbai,ATM Machine,14,14,0
+1701,78281.94,UPI,Mumbai,Tablet,8,24,0
+1702,13845.72,ATM,Mumbai,Laptop,5,14,0
+1703,163597.43,NetBanking,Bangalore,Laptop,10,19,1
+1704,187836.94,Card,Mumbai,Tablet,5,7,1
+1705,1587.92,ATM,Bangalore,Mobile,14,13,0
+1706,121009.24,ATM,Chennai,ATM Machine,15,19,1
+1707,175859.95,RTGS,Bangalore,Mobile,12,3,0
+1708,57653.57,RTGS,Punjab,ATM Machine,7,20,0
+1709,164703.58,,Bangalore,,3,20,1
+1710,146675.47,RTGS,Bangalore,Laptop,12,19,1
+1711,19197.28,NetBanking,Delhi,Laptop,15,6,0
+1712,54827.88,NetBanking,Chennai,ATM Machine,11,3,0
+1713,139638.99,NetBanking,Mumbai,Tablet,7,25,1
+1714,110609.5,NEFT,Delhi,Mobile,9,25,1
+1715,155924.18,RTGS,Bangalore,Laptop,5,7,0
+1716,101262.31,RTGS,Delhi,Mobile,11,23,1
+1717,135156.85,,Bangalore,,12,13,0
+1718,171169.05,RTGS,Delhi,Mobile,5,4,0
+1719,141849.01,ATM,Punjab,Tablet,8,15,1
+1720,13740.61,Card,Kolkata,Laptop,12,15,0
+1721,28137.13,NEFT,Mumbai,Laptop,14,1,0
+1722,121437.01,ATM,Punjab,Mobile,9,24,1
+1723,78230.82,UPI,Kolkata,Mobile,11,9,0
+1724,30783.95,,Mumbai,,12,2,0
+1725,178548.27,Card,Mumbai,Tablet,12,2,1
+1726,167316.58,Card,Kolkata,Mobile,7,23,1
+1727,61734.02,UPI,Chennai,Mobile,1,25,0
+1728,75541.37,ATM,Mumbai,ATM Machine,15,8,0
+1729,40077.14,UPI,Bangalore,Mobile,1,11,0
+1730,164123.26,NetBanking,Kolkata,Mobile,4,4,0
+1731,159405.14,NetBanking,Mumbai,Laptop,1,14,0
+1732,102548.77,NEFT,Punjab,Laptop,10,7,0
+1733,186872.04,RTGS,Bangalore,Mobile,4,7,0
+1734,21266.47,NEFT,Mumbai,Mobile,7,21,0
+1735,63316.42,RTGS,Mumbai,Tablet,4,3,0
+1736,131626.54,,Kolkata,,1,3,0
+1737,177103.46,RTGS,Punjab,Tablet,2,23,1
+1738,107282.69,Card,Mumbai,ATM Machine,2,20,1
+1739,64938.42,NetBanking,Kolkata,Tablet,11,25,0
+1740,138774.78,NEFT,Mumbai,ATM Machine,14,22,1
+1741,96477.86,NEFT,Delhi,Tablet,7,17,0
+1742,128154.33,ATM,Chennai,Mobile,4,1,1
+1743,123308.1,UPI,Punjab,Laptop,12,14,0
+1744,151473.42,Card,Delhi,Mobile,3,12,0
+1745,99795.42,ATM,Mumbai,Tablet,4,21,1
+1746,7677.55,NetBanking,Chennai,Tablet,12,11,0
+1747,26939.98,NEFT,Kolkata,Mobile,9,14,0
+1748,129644.48,NEFT,Delhi,Laptop,14,24,1
+1749,66320.93,ATM,Mumbai,Mobile,15,22,0
+1750,197676.42,NetBanking,Kolkata,Laptop,10,13,0
+1751,104342.24,ATM,Bangalore,Mobile,2,16,1
+1752,14089.99,ATM,Delhi,Laptop,4,5,0
+1753,18442.7,Card,Chennai,Laptop,4,17,0
+1754,15725.09,NetBanking,Bangalore,ATM Machine,3,24,0
+1755,39587.5,RTGS,Mumbai,Laptop,5,10,0
+1756,115326.72,NetBanking,Mumbai,ATM Machine,14,16,1
+1757,16095.19,NEFT,Bangalore,Tablet,3,16,0
+1758,88331.08,Card,Chennai,Tablet,13,5,0
+1759,163938.8,RTGS,Delhi,Tablet,7,3,1
+1760,151795.78,NEFT,Chennai,Laptop,9,24,1
+1761,35222.29,RTGS,Bangalore,ATM Machine,8,10,0
+1762,75091.86,,Bangalore,,6,5,0
+1763,143001.19,ATM,Mumbai,Laptop,1,1,1
+1764,172344.86,NetBanking,Kolkata,ATM Machine,8,13,0
+1765,185145.65,RTGS,Kolkata,ATM Machine,7,16,1
+1766,61631.38,Card,Delhi,Tablet,15,2,0
+1767,198495.25,UPI,Bangalore,Laptop,4,25,1
+1768,87315.96,NEFT,Kolkata,ATM Machine,9,23,0
+1769,97775.51,NetBanking,Punjab,Mobile,11,13,0
+1770,185311.1,NetBanking,Mumbai,Laptop,8,2,0
+1771,184301.56,NEFT,Kolkata,Mobile,12,22,1
+1772,129102.17,NEFT,Chennai,Tablet,11,5,1
+1773,50932.18,Card,Chennai,Laptop,1,4,0
+1774,154217.34,NetBanking,Kolkata,Tablet,7,23,1
+1775,117273.47,UPI,Chennai,Laptop,15,14,0
+1776,33248.14,RTGS,Punjab,ATM Machine,9,18,0
+1777,131731.36,RTGS,Chennai,ATM Machine,12,14,0
+1778,150517.2,NetBanking,Delhi,Mobile,11,19,1
+1779,155360.55,NEFT,Mumbai,ATM Machine,12,7,0
+1780,186010.37,RTGS,Kolkata,ATM Machine,1,6,0
+1781,163296.24,UPI,Delhi,Mobile,13,23,1
+1782,83626.14,RTGS,Kolkata,ATM Machine,12,14,0
+1783,34209.79,NEFT,Mumbai,Laptop,4,16,0
+1784,36478.67,,Bangalore,,3,7,0
+1785,11890.51,ATM,Mumbai,ATM Machine,15,14,0
+1786,88202.02,Card,Delhi,Laptop,2,10,0
+1787,17232.84,UPI,Punjab,Mobile,6,1,0
+1788,117170.72,RTGS,Bangalore,Mobile,1,2,0
+1789,53289.54,UPI,Kolkata,Mobile,2,7,0
+1790,104514.68,UPI,Bangalore,ATM Machine,15,16,1
+1791,94699.03,NEFT,Chennai,Tablet,6,12,0
+1792,136403.81,NEFT,Punjab,Laptop,6,22,1
+1793,79754.42,Card,Delhi,ATM Machine,14,11,0
+1794,161273.41,UPI,Bangalore,Tablet,12,5,1
+1795,5233.52,UPI,Chennai,ATM Machine,12,25,0
+1796,163028.85,NEFT,Bangalore,Tablet,9,14,1
+1797,132079.66,UPI,Kolkata,ATM Machine,1,21,1
+1798,72105.1,UPI,Kolkata,ATM Machine,11,15,0
+1799,46788.37,RTGS,Bangalore,Mobile,6,14,0
+1800,187823.04,RTGS,Kolkata,Mobile,12,13,0
+1801,58843.21,ATM,Kolkata,Laptop,14,17,0
+1802,175259.18,NetBanking,Chennai,Mobile,3,16,1
+1803,159384.47,NEFT,Kolkata,Tablet,3,15,1
+1804,191014.74,RTGS,Kolkata,Laptop,4,7,0
+1805,34169.56,NetBanking,Kolkata,Mobile,2,14,0
+1806,198672.96,UPI,Mumbai,ATM Machine,15,13,0
+1807,153285.13,ATM,Kolkata,ATM Machine,11,16,1
+1808,190305.63,NetBanking,Delhi,Laptop,15,18,1
+1809,126746.28,RTGS,Delhi,ATM Machine,14,8,0
+1810,186362.81,Card,Delhi,ATM Machine,7,23,1
+1811,148619.27,NetBanking,Bangalore,Tablet,13,8,1
+1812,44787.81,UPI,Punjab,Mobile,2,3,0
+1813,68113.55,Card,Mumbai,Mobile,10,12,0
+1814,25570.75,NEFT,Bangalore,Mobile,5,2,0
+1815,118052.95,ATM,Bangalore,Tablet,6,25,1
+1816,73068.27,NetBanking,Mumbai,Laptop,2,13,0
+1817,1936.79,RTGS,Punjab,Laptop,14,10,0
+1818,167459.61,RTGS,Kolkata,Tablet,3,20,1
+1819,56750.23,NetBanking,Kolkata,Mobile,10,11,0
+1820,61847.4,NetBanking,Delhi,ATM Machine,14,23,0
+1821,114836.99,NetBanking,Mumbai,Tablet,5,23,1
+1822,193302.49,UPI,Punjab,Laptop,14,23,1
+1823,42201.56,NetBanking,Mumbai,Mobile,15,25,0
+1824,35886.14,RTGS,Kolkata,Tablet,5,22,0
+1825,182484.04,ATM,Delhi,Tablet,6,14,1
+1826,135611.95,NEFT,Bangalore,Tablet,2,17,1
+1827,145378.24,NEFT,Kolkata,Laptop,12,18,1
+1828,78815.11,ATM,Punjab,Mobile,14,23,0
+1829,60884.39,NetBanking,Mumbai,Laptop,8,23,0
+1830,96540.1,ATM,Mumbai,Laptop,13,24,1
+1831,39211.45,NetBanking,Delhi,ATM Machine,12,19,0
+1832,20479.37,ATM,Bangalore,Tablet,11,6,0
+1833,185204.47,UPI,Punjab,Tablet,3,2,1
+1834,23557.63,Card,Kolkata,ATM Machine,10,14,0
+1835,193948.42,NetBanking,Kolkata,Tablet,4,2,1
+1836,23848.63,RTGS,Bangalore,ATM Machine,12,20,0
+1837,190915.62,NetBanking,Kolkata,Tablet,13,23,1
+1838,198233.68,NetBanking,Kolkata,Mobile,13,15,0
+1839,172992.67,NetBanking,Bangalore,ATM Machine,11,21,1
+1840,89079.14,UPI,Delhi,Mobile,2,4,0
+1841,97894.77,NetBanking,Chennai,Laptop,1,19,0
+1842,114639.08,Card,Bangalore,ATM Machine,12,24,1
+1843,19001.19,Card,Mumbai,Tablet,8,21,0
+1844,140577.12,NEFT,Chennai,Laptop,2,11,0
+1845,12793.31,Card,Mumbai,Tablet,14,23,0
+1846,4047.3,Card,Chennai,Tablet,2,17,0
+1847,167445.07,Card,Kolkata,Mobile,13,25,1
+1848,41572.01,NetBanking,Delhi,Laptop,14,20,0
+1849,139073.66,UPI,Chennai,Tablet,13,11,1
+1850,24696.76,ATM,Chennai,Laptop,11,6,0
+1851,17655.4,NEFT,Delhi,Mobile,2,17,0
+1852,59785.73,Card,Mumbai,Tablet,11,1,0
+1853,49742.58,UPI,Chennai,ATM Machine,11,18,0
+1854,89039.57,Card,Bangalore,ATM Machine,9,12,0
+1855,121273.81,Card,Mumbai,Mobile,11,2,0
+1856,47496.36,ATM,Mumbai,ATM Machine,14,7,0
+1857,191488.84,Card,Chennai,Laptop,10,12,0
+1858,55551.4,NetBanking,Chennai,Tablet,2,18,0
+1859,51067.98,RTGS,Kolkata,Laptop,7,15,0
+1860,16742.49,NEFT,Kolkata,Tablet,12,5,0
+1861,107227.27,UPI,Kolkata,ATM Machine,11,23,1
+1862,129149.69,NetBanking,Punjab,Laptop,7,5,0
+1863,63340.43,RTGS,Bangalore,Mobile,10,8,0
+1864,15597.17,UPI,Chennai,Mobile,11,18,0
+1865,81415.57,NEFT,Kolkata,Mobile,6,11,0
+1866,155636.38,ATM,Mumbai,ATM Machine,1,4,1
+1867,75493.48,ATM,Bangalore,Mobile,13,4,0
+1868,35228.7,NetBanking,Punjab,Tablet,2,17,0
+1869,69845.15,Card,Punjab,ATM Machine,10,4,0
+1870,179324.39,ATM,Punjab,Tablet,3,12,1
+1871,161236.39,NetBanking,Chennai,Tablet,8,19,1
+1872,25601.68,UPI,Kolkata,Laptop,11,5,0
+1873,28619.76,Card,Kolkata,ATM Machine,1,24,0
+1874,127874.78,NEFT,Kolkata,Laptop,11,20,1
+1875,83706.93,RTGS,Mumbai,Tablet,6,15,0
+1876,100495.63,NEFT,Bangalore,Laptop,5,21,1
+1877,171598.5,,Bangalore,,14,3,0
+1878,126971.87,UPI,Kolkata,Laptop,2,6,0
+1879,115105.81,,Kolkata,,9,16,1
+1880,161688.55,UPI,Bangalore,Laptop,8,16,1
+1881,103050.8,NetBanking,Chennai,Mobile,7,1,0
+1882,123295.69,NetBanking,Delhi,Tablet,12,18,1
+1883,149958.62,ATM,Kolkata,Mobile,10,15,1
+1884,192933.01,NetBanking,Chennai,Laptop,3,3,0
+1885,73473.48,ATM,Chennai,ATM Machine,1,14,0
+1886,99152.02,ATM,Punjab,Mobile,6,22,1
+1887,50028.07,Card,Delhi,ATM Machine,5,16,0
+1888,58779.65,ATM,Delhi,Tablet,4,10,0
+1889,185828.89,NetBanking,Chennai,Mobile,15,15,0
+1890,178509.53,RTGS,Delhi,ATM Machine,1,20,1
+1891,92124.74,NEFT,Punjab,Mobile,1,12,0
+1892,178050.24,ATM,Bangalore,ATM Machine,1,4,1
+1893,86217.68,ATM,Delhi,Laptop,7,4,1
+1894,182630.51,UPI,Mumbai,ATM Machine,4,16,1
+1895,79132.23,NEFT,Punjab,Tablet,15,6,0
+1896,107331.83,NEFT,Delhi,Tablet,11,15,0
+1897,32450.68,NEFT,Kolkata,Tablet,1,12,0
+1898,176726.9,NetBanking,Mumbai,Mobile,4,10,0
+1899,8147.24,RTGS,Bangalore,ATM Machine,15,2,0
+1900,32146.47,ATM,Bangalore,ATM Machine,2,14,0
+1901,97864.66,RTGS,Kolkata,Laptop,6,25,0
+1902,152902.1,RTGS,Chennai,Tablet,3,4,1
+1903,191539.95,UPI,Mumbai,Laptop,6,17,1
+1904,2828.43,NetBanking,Mumbai,Mobile,11,11,0
+1905,85990.04,Card,Kolkata,Mobile,7,16,0
+1906,57964.38,RTGS,Delhi,Tablet,4,20,0
+1907,30583.9,Card,Mumbai,Laptop,5,25,0
+1908,23092.5,NEFT,Kolkata,Laptop,11,14,0
+1909,39762.65,NetBanking,Delhi,Laptop,4,19,0
+1910,125818.69,ATM,Mumbai,Mobile,3,13,1
+1911,7769.45,ATM,Mumbai,Tablet,1,20,0
+1912,40008.73,UPI,Bangalore,Tablet,9,10,0
+1913,140061.76,ATM,Mumbai,ATM Machine,7,16,1
+1914,12363.81,RTGS,Kolkata,Mobile,5,4,0
+1915,53922.29,NEFT,Punjab,Tablet,4,11,0
+1916,179031.74,ATM,Delhi,Mobile,1,22,1
+1917,148976.47,ATM,Punjab,Tablet,5,20,1
+1918,20242.26,ATM,Punjab,Tablet,6,11,0
+1919,60940.9,UPI,Kolkata,Mobile,11,18,0
+1920,154115.68,ATM,Punjab,ATM Machine,12,12,1
+1921,148612.11,Card,Chennai,ATM Machine,4,21,1
+1922,55261.79,Card,Bangalore,Mobile,15,4,0
+1923,26184.03,NetBanking,Chennai,Mobile,1,19,0
+1924,193669.2,NetBanking,Mumbai,Laptop,12,15,0
+1925,185107.58,UPI,Chennai,ATM Machine,5,24,1
+1926,94892.28,ATM,Chennai,Laptop,1,5,1
+1927,38422.17,Card,Kolkata,ATM Machine,15,25,0
+1928,170702.32,Card,Punjab,ATM Machine,8,21,1
+1929,143493.44,RTGS,Delhi,Tablet,7,17,1
+1930,186273.33,Card,Delhi,Laptop,10,9,0
+1931,139371.57,ATM,Punjab,Mobile,10,2,1
+1932,158898.64,NetBanking,Mumbai,Tablet,8,22,1
+1933,106540.72,Card,Delhi,Laptop,8,25,1
+1934,101904.75,Card,Bangalore,Tablet,10,9,0
+1935,41464.23,UPI,Mumbai,Laptop,10,23,0
+1936,1871.38,Card,Bangalore,ATM Machine,5,8,0
+1937,59343.1,NEFT,Chennai,Mobile,3,8,0
+1938,9217.93,ATM,Punjab,Mobile,11,5,0
+1939,188415.0,NEFT,Mumbai,ATM Machine,14,2,0
+1940,128518.38,ATM,Mumbai,Mobile,1,21,1
+1941,69557.63,Card,Punjab,ATM Machine,2,23,0
+1942,176808.88,NEFT,Kolkata,Laptop,7,20,1
+1943,59049.58,UPI,Kolkata,Mobile,14,12,0
+1944,43933.99,NEFT,Mumbai,ATM Machine,1,18,0
+1945,131497.79,Card,Delhi,Tablet,11,9,1
+1946,174018.16,NetBanking,Chennai,Laptop,14,15,0
+1947,44205.74,NEFT,Mumbai,Tablet,3,15,0
+1948,46421.46,NetBanking,Bangalore,ATM Machine,3,16,0
+1949,18828.84,ATM,Bangalore,Laptop,14,6,0
+1950,37853.1,RTGS,Kolkata,Laptop,11,10,0
+1951,4307.36,ATM,Mumbai,Tablet,11,20,0
+1952,37650.82,ATM,Delhi,Tablet,4,15,0
+1953,181835.3,RTGS,Delhi,Laptop,12,25,1
+1954,161617.75,Card,Delhi,Tablet,7,1,1
+1955,22096.1,UPI,Kolkata,Mobile,3,8,0
+1956,154046.51,NEFT,Mumbai,Mobile,13,1,0
+1957,191527.78,UPI,Chennai,ATM Machine,14,23,1
+1958,17084.54,ATM,Bangalore,Tablet,14,6,0
+1959,61546.26,RTGS,Mumbai,Laptop,1,18,0
+1960,138439.04,NetBanking,Chennai,Mobile,1,2,0
+1961,20652.78,NEFT,Delhi,Tablet,3,1,0
+1962,182442.18,UPI,Mumbai,Tablet,7,5,1
+1963,70726.65,NEFT,Mumbai,Tablet,11,23,0
+1964,164574.7,UPI,Bangalore,Laptop,2,8,0
+1965,20437.08,NEFT,Punjab,Mobile,10,11,0
+1966,23758.36,UPI,Delhi,Laptop,3,14,0
+1967,106143.08,Card,Mumbai,Tablet,3,22,1
+1968,137463.43,Card,Punjab,ATM Machine,15,4,0
+1969,54291.55,RTGS,Kolkata,ATM Machine,15,9,0
+1970,162162.81,NetBanking,Delhi,Mobile,14,5,0
+1971,155579.03,ATM,Punjab,Laptop,7,15,1
+1972,144296.56,RTGS,Delhi,Mobile,10,14,0
+1973,191921.1,NEFT,Mumbai,Mobile,6,5,0
+1974,36456.28,RTGS,Punjab,ATM Machine,8,14,0
+1975,96309.58,RTGS,Chennai,ATM Machine,3,21,0
+1976,184328.82,RTGS,Bangalore,Tablet,9,18,1
+1977,98571.02,Card,Mumbai,Tablet,2,19,0
+1978,143012.72,Card,Chennai,Laptop,12,3,0
+1979,47115.09,UPI,Mumbai,Mobile,6,18,0
+1980,94837.88,ATM,Delhi,Mobile,15,12,1
+1981,72235.62,ATM,Punjab,Tablet,3,18,0
+1982,194366.74,RTGS,Mumbai,Laptop,14,8,0
+1983,11267.55,ATM,Delhi,Laptop,7,24,0
+1984,5366.74,RTGS,Punjab,Mobile,12,4,0
+1985,132583.19,UPI,Bangalore,Laptop,1,5,0
+1986,73112.32,UPI,Mumbai,Mobile,1,19,0
+1987,166230.49,RTGS,Mumbai,Laptop,8,24,1
+1988,28108.47,Card,Kolkata,ATM Machine,8,14,0
+1989,144539.23,RTGS,Kolkata,Mobile,5,4,0
+1990,31261.88,NetBanking,Delhi,Laptop,9,6,0
+1991,2272.43,RTGS,Kolkata,Tablet,9,23,0
+1992,165920.69,Card,Chennai,ATM Machine,12,8,0
+1993,84791.69,ATM,Punjab,Mobile,9,13,1
+1994,195587.46,ATM,Kolkata,Laptop,7,20,1
+1995,11293.76,RTGS,Mumbai,Mobile,14,23,0
+1996,93740.38,NEFT,Kolkata,Tablet,14,13,0
+1997,33048.39,NEFT,Kolkata,Tablet,4,9,0
+1998,21769.34,UPI,Punjab,ATM Machine,1,8,0
+1999,56513.17,Card,Delhi,Mobile,4,20,0
+2000,2294.3,NEFT,Mumbai,Laptop,11,2,0
+2001,48143.0,UPI,Chennai,Mobile,10,16,0
+2002,9231.55,NEFT,Delhi,ATM Machine,1,12,0
+2003,150360.72,RTGS,Chennai,Laptop,6,25,1
+2004,78189.2,NEFT,Mumbai,Mobile,6,14,0
+2005,179312.58,Card,Delhi,Laptop,1,19,1
+2006,159234.25,RTGS,Chennai,Mobile,5,6,0
+2007,30392.41,RTGS,Delhi,Mobile,12,8,0
+2008,176891.97,NetBanking,Kolkata,Laptop,13,23,1
+2009,32293.3,Card,Chennai,ATM Machine,8,5,0
+2010,67870.24,,Chennai,,1,23,0
+2011,154857.58,RTGS,Mumbai,Laptop,10,20,1
+2012,15092.16,ATM,Chennai,Tablet,2,1,0
+2013,28610.24,NEFT,Chennai,Mobile,8,4,0
+2014,91016.09,ATM,Punjab,Laptop,2,9,1
+2015,115344.67,NEFT,Delhi,Mobile,3,23,1
+2016,154410.91,,Bangalore,,13,15,0
+2017,130093.39,ATM,Delhi,Tablet,1,12,1
+2018,171814.75,RTGS,Bangalore,Laptop,8,12,0
+2019,102544.6,Card,Punjab,ATM Machine,2,22,1
+2020,82697.53,RTGS,Punjab,Mobile,10,21,0
+2021,11506.03,ATM,Kolkata,Mobile,3,4,0
+2022,58203.05,ATM,Chennai,Tablet,14,3,0
+2023,44687.95,RTGS,Kolkata,Mobile,6,15,0
+2024,93750.89,Card,Bangalore,Mobile,2,6,0
+2025,146382.45,RTGS,Bangalore,Laptop,7,11,0
+2026,12987.86,NEFT,Chennai,Tablet,4,23,0
+2027,148282.82,UPI,Punjab,Tablet,1,18,1
+2028,31232.65,RTGS,Mumbai,Laptop,6,19,0
+2029,6361.52,Card,Bangalore,Mobile,15,12,0
+2030,157932.87,RTGS,Mumbai,Mobile,4,1,0
+2031,190533.74,NetBanking,Bangalore,ATM Machine,5,21,1
+2032,35303.51,ATM,Delhi,ATM Machine,7,3,0
+2033,59737.53,NetBanking,Bangalore,Tablet,9,7,0
+2034,133961.92,NEFT,Mumbai,Mobile,2,14,0
+2035,68469.63,NEFT,Mumbai,Laptop,6,14,0
+2036,96376.89,Card,Kolkata,Laptop,12,14,0
+2037,71003.01,NetBanking,Chennai,Tablet,14,1,0
+2038,112225.6,Card,Mumbai,Mobile,12,22,1
+2039,115740.02,ATM,Punjab,ATM Machine,1,5,1
+2040,179310.57,ATM,Bangalore,ATM Machine,2,22,1
+2041,81336.69,Card,Kolkata,Mobile,8,5,0
+2042,126895.18,NetBanking,Chennai,Mobile,1,7,0
+2043,149166.94,ATM,Bangalore,Laptop,10,13,1
+2044,43305.84,ATM,Mumbai,Mobile,6,12,0
+2045,3336.63,NEFT,Chennai,Mobile,12,16,0
+2046,129817.44,RTGS,Bangalore,Tablet,6,12,1
+2047,165654.35,RTGS,Chennai,ATM Machine,2,6,0
+2048,91818.83,NEFT,Mumbai,Laptop,9,14,0
+2049,76374.51,NetBanking,Kolkata,Tablet,11,10,0
+2050,140448.32,UPI,Delhi,Mobile,2,21,1
+2051,3383.66,RTGS,Delhi,Tablet,12,25,0
+2052,124802.76,Card,Delhi,Tablet,9,19,1
+2053,161193.54,NetBanking,Punjab,Tablet,4,8,1
+2054,155398.36,Card,Bangalore,Mobile,4,16,1
+2055,190115.24,NEFT,Bangalore,Tablet,15,21,1
+2056,140796.61,NetBanking,Bangalore,Mobile,6,8,0
+2057,101561.41,NEFT,Kolkata,ATM Machine,5,14,0
+2058,134692.83,,Bangalore,,1,1,0
+2059,30759.73,NEFT,Chennai,ATM Machine,6,6,0
+2060,191836.2,RTGS,Mumbai,Tablet,4,20,1
+2061,128922.43,UPI,Chennai,Tablet,3,21,1
+2062,78143.3,NetBanking,Mumbai,Tablet,15,11,0
+2063,103503.69,RTGS,Mumbai,Mobile,12,5,0
+2064,100900.98,NetBanking,Chennai,Tablet,14,25,1
+2065,125500.94,NEFT,Chennai,Laptop,6,7,0
+2066,18741.56,UPI,Bangalore,Mobile,11,25,0
+2067,118698.31,UPI,Chennai,Mobile,10,13,0
+2068,5155.45,NetBanking,Mumbai,Tablet,11,21,0
+2069,155540.19,ATM,Mumbai,Laptop,5,7,1
+2070,107129.9,ATM,Kolkata,Tablet,13,9,1
+2071,131885.61,NEFT,Delhi,Laptop,11,1,0
+2072,127713.48,Card,Delhi,Mobile,8,20,1
+2073,24624.6,ATM,Punjab,ATM Machine,15,6,0
+2074,18646.15,RTGS,Punjab,Laptop,7,4,0
+2075,98258.29,UPI,Bangalore,Mobile,8,21,0
+2076,15354.91,NetBanking,Bangalore,Tablet,15,11,0
+2077,126747.0,RTGS,Mumbai,Laptop,5,1,0
+2078,180737.27,NetBanking,Chennai,Mobile,2,11,0
+2079,198748.54,RTGS,Chennai,Mobile,3,17,1
+2080,148365.2,UPI,Mumbai,Mobile,9,1,0
+2081,103647.18,ATM,Mumbai,ATM Machine,2,7,1
+2082,5996.57,ATM,Mumbai,Mobile,12,23,0
+2083,187975.64,,Punjab,,4,3,1
+2084,69775.82,Card,Kolkata,ATM Machine,8,24,0
+2085,161821.45,RTGS,Chennai,Tablet,15,7,1
+2086,50093.62,ATM,Kolkata,ATM Machine,7,4,0
+2087,116771.29,Card,Punjab,Laptop,13,7,0
+2088,190757.04,RTGS,Bangalore,Tablet,7,20,1
+2089,149441.15,NEFT,Chennai,Mobile,10,13,0
+2090,85919.66,Card,Punjab,ATM Machine,15,21,0
+2091,163886.4,RTGS,Mumbai,Mobile,9,9,0
+2092,117415.16,NEFT,Chennai,ATM Machine,7,1,0
+2093,23018.53,NEFT,Bangalore,Laptop,6,8,0
+2094,14620.8,NetBanking,Punjab,ATM Machine,3,25,0
+2095,62959.13,UPI,Punjab,Mobile,12,11,0
+2096,42833.11,,Punjab,,9,3,0
+2097,77179.62,Card,Mumbai,Laptop,2,18,0
+2098,55681.89,Card,Kolkata,Mobile,10,21,0
+2099,84407.85,RTGS,Punjab,ATM Machine,4,7,0
+2100,10026.98,RTGS,Bangalore,Mobile,5,14,0
+2101,23939.88,RTGS,Mumbai,ATM Machine,10,13,0
+2102,47360.74,UPI,Punjab,Mobile,11,19,0
+2103,197592.16,RTGS,Punjab,Laptop,14,13,0
+2104,7497.94,Card,Chennai,Mobile,6,21,0
+2105,3352.83,RTGS,Delhi,Tablet,12,10,0
+2106,55007.24,NEFT,Bangalore,Mobile,9,25,0
+2107,62703.61,Card,Delhi,Tablet,5,23,0
+2108,196794.97,RTGS,Kolkata,Mobile,14,12,0
+2109,187546.98,UPI,Delhi,Laptop,1,1,0
+2110,27833.01,NEFT,Kolkata,Tablet,4,6,0
+2111,17694.54,NetBanking,Punjab,Mobile,15,23,0
+2112,173616.17,NEFT,Delhi,Mobile,1,10,0
+2113,15100.93,NEFT,Kolkata,Tablet,5,23,0
+2114,34150.69,ATM,Chennai,Tablet,2,5,0
+2115,63934.6,ATM,Chennai,Tablet,11,15,0
+2116,133680.23,Card,Chennai,Laptop,10,16,1
+2117,132287.67,NEFT,Punjab,Tablet,4,3,1
+2118,52836.03,NEFT,Kolkata,Mobile,6,18,0
+2119,167124.87,ATM,Kolkata,Laptop,12,3,1
+2120,15121.37,RTGS,Delhi,Laptop,1,22,0
+2121,43305.48,RTGS,Mumbai,Tablet,2,11,0
+2122,41811.43,Card,Chennai,ATM Machine,13,10,0
+2123,141731.62,NetBanking,Mumbai,Mobile,15,5,0
+2124,43835.09,NEFT,Bangalore,Tablet,14,20,0
+2125,102741.46,RTGS,Mumbai,Mobile,5,14,0
+2126,32922.85,NEFT,Chennai,Mobile,3,15,0
+2127,175251.63,NetBanking,Delhi,Laptop,1,15,0
+2128,37487.25,UPI,Bangalore,Tablet,6,9,0
+2129,23753.41,Card,Delhi,ATM Machine,7,7,0
+2130,30208.95,Card,Bangalore,ATM Machine,1,15,0
+2131,54590.51,UPI,Delhi,Tablet,12,14,0
+2132,38866.93,ATM,Bangalore,Laptop,10,9,0
+2133,105959.59,RTGS,Chennai,Tablet,2,22,1
+2134,10069.3,ATM,Delhi,Laptop,2,2,0
+2135,179022.19,Card,Punjab,Laptop,2,18,1
+2136,20296.29,ATM,Chennai,Tablet,7,13,0
+2137,20350.72,NetBanking,Kolkata,ATM Machine,8,7,0
+2138,34288.72,ATM,Punjab,ATM Machine,12,20,0
+2139,57666.93,UPI,Delhi,Laptop,9,23,0
+2140,124461.46,NetBanking,Punjab,Laptop,3,11,0
+2141,136320.35,ATM,Mumbai,ATM Machine,15,15,1
+2142,28452.55,UPI,Kolkata,Tablet,7,11,0
+2143,4263.29,NEFT,Delhi,Laptop,11,25,0
+2144,170632.62,Card,Punjab,Tablet,10,1,1
+2145,97712.64,ATM,Bangalore,Mobile,1,1,1
+2146,113496.62,NEFT,Mumbai,Laptop,13,5,0
+2147,155073.78,UPI,Punjab,ATM Machine,8,16,1
+2148,146989.52,Card,Punjab,Tablet,5,12,1
+2149,91804.28,NEFT,Punjab,ATM Machine,15,17,0
+2150,154927.81,Card,Bangalore,Mobile,5,22,1
+2151,103909.85,NetBanking,Delhi,Laptop,7,8,0
+2152,131907.45,ATM,Punjab,Tablet,1,8,1
+2153,115559.08,NetBanking,Bangalore,ATM Machine,4,24,1
+2154,17945.87,RTGS,Kolkata,Mobile,5,21,0
+2155,135792.42,RTGS,Chennai,Laptop,5,22,1
+2156,69834.13,NEFT,Bangalore,Tablet,5,10,0
+2157,38195.48,Card,Chennai,ATM Machine,14,20,0
+2158,24679.96,RTGS,Chennai,ATM Machine,5,4,0
+2159,193897.03,RTGS,Kolkata,Laptop,8,22,1
+2160,30130.53,NEFT,Chennai,Laptop,5,16,0
+2161,57723.16,NEFT,Delhi,Tablet,1,7,0
+2162,56675.16,Card,Delhi,Mobile,8,10,0
+2163,1117.54,NEFT,Kolkata,Mobile,1,9,0
+2164,27629.99,NEFT,Chennai,Laptop,2,23,0
+2165,54206.71,NetBanking,Mumbai,Tablet,10,3,0
+2166,58231.32,UPI,Bangalore,ATM Machine,4,22,0
+2167,127445.23,RTGS,Bangalore,Mobile,15,9,0
+2168,184046.81,,Punjab,,10,14,0
+2169,135816.75,NEFT,Chennai,Laptop,11,25,1
+2170,39981.38,ATM,Bangalore,Laptop,5,10,0
+2171,17211.03,Card,Kolkata,Tablet,9,6,0
+2172,75255.59,RTGS,Delhi,Laptop,9,15,0
+2173,138857.26,Card,Kolkata,ATM Machine,8,12,0
+2174,85591.07,RTGS,Bangalore,Tablet,1,18,0
+2175,5381.78,RTGS,Delhi,Laptop,10,10,0
+2176,157347.75,Card,Chennai,ATM Machine,3,20,1
+2177,108699.58,Card,Punjab,Mobile,13,13,0
+2178,25274.57,NetBanking,Delhi,Tablet,13,25,0
+2179,174994.68,RTGS,Delhi,Mobile,1,9,0
+2180,165995.87,NetBanking,Delhi,ATM Machine,10,4,0
+2181,164405.83,Card,Bangalore,ATM Machine,14,2,0
+2182,24376.39,Card,Kolkata,Mobile,12,7,0
+2183,103301.18,Card,Kolkata,Tablet,3,8,0
+2184,179020.96,NetBanking,Mumbai,ATM Machine,11,10,0
+2185,143856.49,UPI,Bangalore,Laptop,2,3,0
+2186,107.14,Card,Delhi,Mobile,4,7,0
+2187,20811.04,UPI,Chennai,Tablet,7,2,0
+2188,185216.28,NEFT,Bangalore,Tablet,3,8,1
+2189,168359.99,Card,Punjab,Tablet,14,22,1
+2190,123469.99,RTGS,Mumbai,Mobile,3,5,0
+2191,163728.17,NetBanking,Mumbai,Laptop,9,24,1
+2192,139955.77,ATM,Bangalore,Tablet,5,10,1
+2193,133540.35,Card,Bangalore,ATM Machine,11,9,0
+2194,78298.73,NetBanking,Delhi,Tablet,7,14,0
+2195,29718.49,NEFT,Bangalore,Mobile,10,13,0
+2196,2302.83,NEFT,Delhi,Tablet,1,12,0
+2197,192563.03,RTGS,Kolkata,Tablet,5,1,1
+2198,196352.56,NEFT,Chennai,Laptop,6,23,1
+2199,105058.62,Card,Delhi,Laptop,11,5,0
+2200,70438.21,NetBanking,Chennai,ATM Machine,8,23,0
